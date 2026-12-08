@@ -1,0 +1,5 @@
+{
+  "players": 10000,
+  "rating": { "floor": 883.8 },
+  "season": { "rounds": 2000 }
+}

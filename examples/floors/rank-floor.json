@@ -1,0 +1,5 @@
+{
+  "players": 10000,
+  "ranks": { "tiers": ["Iron", "Bronze", "Silver", "Gold", "Platinum", "Diamond", "Ascendant", "Immortal"], "divisions": 3, "pointsPerDivision": 100, "divisionNames": ["1", "2", "3"], "bottom": 883.8, "top": 2197.8 },
+  "season": { "rounds": 2000 }
+}

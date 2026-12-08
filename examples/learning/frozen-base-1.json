@@ -1,0 +1,6 @@
+{
+  "players": 10000,
+  "improvement": { "basePerGame": 1, "frozen": 0.2 },
+  "season": { "rounds": 1500 },
+  "seed": 12
+}

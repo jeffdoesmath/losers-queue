@@ -1,0 +1,1 @@
+{ "players": 10000, "rating": { "system": "elo", "k": 32 }, "churn": { "base": 0.001, "perLoss": 0.001, "leave": true }, "joins": [{ "label": "newcomers", "perRound": 20, "skill": { "mean": 1200, "sd": 250 } }] }

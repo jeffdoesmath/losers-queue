@@ -1,0 +1,1 @@
+{ "players": 10000, "rating": { "system": "glicko2" }, "ranks": {} }

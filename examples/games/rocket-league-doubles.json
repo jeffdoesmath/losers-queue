@@ -1,0 +1,32 @@
+{
+  "about": {
+    "name": "Rocket League: Doubles, Season 23 (2026)",
+    "sourced": [
+      "The rank is a band of the MMR (shown as a number since Season 22), not points on top of it.",
+      "Tiers placed so a pool rated at its skill splits like Psyonix's Season 23 Doubles numbers: 7.0 / 17.7 / 27.9 / 22.4 / 16.2 / 7.7 / 1.2 / 0.04% from Bronze to Supersonic Legend."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "Each tier's I, II and III split its MMR band evenly; the four divisions inside each are left out.",
+      "No seasonal soft reset: this is one season under way.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://www.rocketleague.com/rundown",
+      "https://www.epicgames.com/help/en-US/c-Category_RocketLeague/a000084481",
+      "https://store.epicgames.com/news/rocket-league-season-22-whats-new-visible-mmr"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "tiers": ["Bronze", "Silver", "Gold", "Platinum", "Diamond", "Champion", "Grand Champion", "Supersonic Legend"],
+    "divisions": 3,
+    "pointsPerDivision": 100,
+    "divisionNames": ["I", "II", "III"],
+    "shares": [6.96, 17.71, 27.86, 22.42, 16.18, 7.67, 1.16, 0.04],
+    "shown": "rating"
+  }
+}

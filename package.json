@@ -1,0 +1,16 @@
+{
+  "name": "losers-queue",
+  "version": "0.1.0",
+  "description": "A simulator for ranked systems: describe a player population and a ranked system, play a season, see what players go through.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "scenario": "node scripts/run.js",
+    "page": "node scripts/serve.js",
+    "numbers": "node scripts/results.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

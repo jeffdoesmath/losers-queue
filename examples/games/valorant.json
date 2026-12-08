@@ -1,0 +1,33 @@
+{
+  "about": {
+    "name": "Valorant: competitive, an act under way",
+    "sourced": [
+      "Iron to Ascendant in 3 divisions, 100 RR to promote; Immortal and Radiant go by leaderboard RR, so here they are one open top tier.",
+      "A hidden MMR sets RR gains and losses.",
+      "Tiers placed so a pool rated at its skill splits like vstats.gg's V26 Act 6 sample: 4.3 / 13.9 / 19.0 / 22.4 / 19.3 / 13.1 / 6.5% from Iron to Ascendant, Immortal and Radiant 1.5% (a tracker sample from the Riot API)."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "RR per game: 20 when rank and MMR agree, 5 to 35 otherwise. Riot gives no numbers.",
+      "Rank Shields and demoting only after a loss at 0 RR are left out; here a loss just goes below the division.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-iron-through-ascendant-ranks",
+      "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-immortal-and-radiant-ranks",
+      "https://www.pcgamer.com/all-valorant-ranks-list/",
+      "https://www.vstats.gg/ranks"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "tiers": ["Iron", "Bronze", "Silver", "Gold", "Platinum", "Diamond", "Ascendant", "Immortal"],
+    "divisions": 3,
+    "pointsPerDivision": 100,
+    "divisionNames": ["1", "2", "3"],
+    "shares": [4.31, 13.88, 19.04, 22.37, 19.31, 13.13, 6.48, 1.48]
+  }
+}

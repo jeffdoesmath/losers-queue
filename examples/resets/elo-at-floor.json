@@ -1,0 +1,6 @@
+{
+  "players": 10000,
+  "rating": { "start": 884, "floor": 884 },
+  "ranks": { "shown": "rating" },
+  "season": { "rounds": 1000 }
+}

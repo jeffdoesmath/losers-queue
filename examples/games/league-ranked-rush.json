@@ -1,0 +1,30 @@
+{
+  "about": {
+    "name": "League of Legends: Ranked Rush (January 2027)",
+    "sourced": [
+      "Everyone's shown rank goes to Iron IV 0 LP; MMR is kept; LP gains are larger than usual.",
+      "Iron to Diamond in 4 divisions of 100 LP, then Master. LP stops at 0.",
+      "Tiers placed on LeagueOfGraphs' December 2026 shares, as in the League preset."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "How much larger the gains are: up to 70 LP a game instead of 35, and twice the pull toward the MMR.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://www.leagueoflegends.com/en-us/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/",
+      "https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp",
+      "https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "shares": [3.9, 16, 20, 23, 18, 14, 4.1, 0.905],
+    "start": "bottom",
+    "pull": 0.1,
+    "max": 70
+  }
+}

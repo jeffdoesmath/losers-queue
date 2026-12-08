@@ -1,0 +1,5 @@
+{
+  "players": 10000,
+  "ranks": { "start": "bottom", "pull": 0.1, "max": 70 },
+  "season": { "rounds": 1000 }
+}

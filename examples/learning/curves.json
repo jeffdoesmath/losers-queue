@@ -1,0 +1,6 @@
+{
+  "players": 10000,
+  "improvement": { "learning": { "gain": 300, "gainSd": 100, "tau": 200, "played": [0, 1000] } },
+  "season": { "warmup": 100, "rounds": 300 },
+  "seed": 11
+}

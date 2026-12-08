@@ -1,0 +1,31 @@
+{
+  "about": {
+    "name": "Overwatch 2: competitive, Season 17 (2025)",
+    "sourced": [
+      "Bronze to Champion in divisions 5 to 1 (before Emerald was added in August 2026).",
+      "Tiers placed so a pool rated at its skill splits like Blizzard's Season 17 numbers: 2.4 / 12.6 / 31.7 / 34.9 / 14.9 / 3.2 / 0.3 / 0.1% from Bronze to Champion."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "The rank is a band of the MMR. Blizzard only says the two are linked.",
+      "Champion is one open top tier, and Demotion Protection is left out.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://overwatch.blizzard.com/en-us/news/24224365/",
+      "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/2/"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "tiers": ["Bronze", "Silver", "Gold", "Platinum", "Diamond", "Master", "Grandmaster", "Champion"],
+    "divisions": 5,
+    "pointsPerDivision": 100,
+    "divisionNames": ["5", "4", "3", "2", "1"],
+    "shares": [2.4, 12.6, 31.7, 34.9, 14.9, 3.2, 0.3, 0.1],
+    "shown": "rating"
+  }
+}

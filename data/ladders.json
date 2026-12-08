@@ -1,0 +1,212 @@
+{
+  "about": "How ranked ladders handle the bottom, the top and resets. One entry per game, as found on 2026-12-08. 'unverified' means no official source was found for it; numbers from leaderboards are snapshots.",
+  "games": [
+    {
+      "game": "Valorant",
+      "shown": "RR, 100 to promote out of each division, Iron 1 to Ascendant 3 (three a tier); open-ended from Immortal",
+      "bottom": "Iron 1. You demote only by losing again at 0 RR; Riot doesn't say what happens at Iron 1 0 RR",
+      "top": "Immortal 2/3 by regional RR thresholds; Radiant needs the threshold and the region's top 500",
+      "topCapped": false,
+      "topExample": "NA #1 at 907 RR (V26 Act 6, mid-act); 1,004 RR in April 2021",
+      "hiddenRating": "yes: MMR sets RR gains and losses; not exposed",
+      "reset": "5 placement games at season, mid-season, Act 1 and Act 4 starts; Act 2/3 placements cut Immortal+ RR by 90%",
+      "sources": [
+        "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-iron-through-ascendant-ranks",
+        "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-immortal-and-radiant-ranks",
+        "https://www.pcgamer.com/all-valorant-ranks-list/",
+        "https://u.gg/val/leaderboards"
+      ]
+    },
+    {
+      "game": "League of Legends",
+      "shown": "LP, 0-100 per division; open-ended from Master",
+      "bottom": "Iron IV; LP stops at 0. A tier demotion lands at 25, 50 or 75 LP depending on MMR",
+      "top": "Master is a threshold; Grandmaster and Challenger have seat caps and minimum LP",
+      "topCapped": false,
+      "topExample": "EUW #1 at 4,626 LP; the first 5,000 LP on 2026-08-10. The cap was removed in patch 26.6",
+      "hiddenRating": "yes: MMR, kept secret; a 2026 Climb Indicator shows when rank lags it",
+      "reset": "one soft reset a year. April 2026: Master+ hard reset (rank and MMR) to Master 0 LP in 6 regions. January 2027 'Ranked Rush': everyone's visible rank to Iron IV, MMR kept, larger LP gains",
+      "startsEveryoneAtBottom": "visible rank only (2027)",
+      "sources": [
+        "https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp",
+        "https://support.riotgames.com/en-us/league-of-legends/gameplay/placements-promotions-series-demotions-and-decay",
+        "https://www.leagueoflegends.com/en-us/news/dev/dev-apex-tier-ranked-reset/",
+        "https://www.leagueoflegends.com/en-us/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/"
+      ]
+    },
+    {
+      "game": "For Honor",
+      "shown": "RP; Bronze to Diamond in 5 divisions of 100, then Master and Grandmaster",
+      "bottom": "Bronze V, 0 RP (no going below 0 is assumed, not stated). A loss can't drop you a rank unless you're already at its floor",
+      "top": "Master and Grandmaster, where gains and losses are 5-20 'based on player skill'",
+      "topCapped": "unverified",
+      "hiddenRating": "not stated; the patch notes and FAQ don't say what matchmaking uses",
+      "reset": "Season 0 (10 September 2026): no placements, everyone starts at Bronze V 0 RP",
+      "startsEveryoneAtBottom": "yes, on the only number shown",
+      "rules": "Duel: +20 a win; losses 5 / 12 / 17 / 20 / 25 from Bronze to Diamond; +25 for each win after 3 in a row",
+      "sources": [
+        "https://www.ubisoft.com/en-us/game/for-honor/news-updates/4WKJhG6v6C9sbCOZkFZ6wG/ranked-faq",
+        "https://www.ubisoft.com/en-us/game/for-honor/news-updates/6YfWsQVp2nCMhStwYqAPu7/patch-notes-2701-for-honor"
+      ]
+    },
+    {
+      "game": "Rainbow Six Siege X",
+      "shown": "RP, 100 a division; Copper, Bronze, Silver, Gold, Platinum, Emerald (added in Ranked 2.0), Diamond, Champion",
+      "bottom": "Copper; a Demotion Shield holds you at 0 RP only if you started the match above 0",
+      "top": "Champion is a threshold, with a leaderboard; a Legend Division from Season 3",
+      "topCapped": "unverified",
+      "hiddenRating": "Ranked 2.0 (Dec 2022 to 2026): yes. Ranked 3.0 (May 2026): removed, matchmaking uses RP",
+      "reset": "2.0: everyone back to Copper V each season with hidden skill kept, up to about +80 / -9 RP while rank was below skill. 3.0: 5 placements with boosted RP",
+      "startsEveryoneAtBottom": "visible rank only (Ranked 2.0)",
+      "rules": "Ranked 2.0, from Ubisoft's examples: about +40 / -30 RP for a player ranked at their skill; up to +80 and as little as -9 far below it",
+      "finding": "Ubisoft, 2023: players reached their skill level by mid-season, then peaked 1-2 divisions above it",
+      "sources": [
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1iJmqRLqYaCkhFJlhOEGYa/y7s4-ranked-20-update",
+        "https://www.ubisoft.com/pl-pl/game/rainbow-six/siege/news-updates/51HYg7wtev23dRtHf3nLcR/ranked-20-y7s4-findings",
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5fzYRZKVVHqqRkkv3m4MyF/ranked-30-update"
+      ]
+    },
+    {
+      "game": "Apex Legends",
+      "shown": "RP",
+      "bottom": "Rookie, 0 RP entry cost; you can't go back to Rookie once out. 3 Demotion Shields. Iron replaces Rookie in Season 32",
+      "top": "Master by RP; Predator is the top 750 per platform",
+      "topCapped": false,
+      "topExample": "PC Predator cutoff 23,323 RP on 2026-12-07 (20,375 a week earlier)",
+      "hiddenRating": "a hidden skill sets your starting tier, but matchmaking 'is based on your current RP'",
+      "reset": "at season start (tier from hidden MMR) and at split two",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/ranked/",
+        "https://www.ea.com/games/apex-legends/news/ranked-roadmap-31-32",
+        "https://apexlegendsstatus.com/points-for-predator"
+      ]
+    },
+    {
+      "game": "Rocket League",
+      "shown": "rank and division; the MMR number can be shown since Season 22 (March 2026)",
+      "bottom": "Bronze I Div I; MMR floor unverified",
+      "top": "Supersonic Legend is an MMR band, not a top-N",
+      "topCapped": false,
+      "topExample": "2v2 #1 on tracker.network at 2,793 MMR",
+      "hiddenRating": "rank comes from MMR, which was hidden until Season 22",
+      "reset": "soft reset every season; since 2024 rank can be moved up after placements",
+      "sources": [
+        "https://www.epicgames.com/help/en-US/c-Category_RocketLeague/a000084481",
+        "https://store.epicgames.com/news/rocket-league-season-22-whats-new-visible-mmr",
+        "https://www.rocketleague.com/news/rocket-league-patch-notes-v2-66-season-22-live/"
+      ]
+    },
+    {
+      "game": "Overwatch",
+      "shown": "rank and division with % progress; Top 500 uses a Challenger Score",
+      "bottom": "Bronze 5. Demotion Protection: progress can sit below a division's range without being shown",
+      "top": "Champion is a threshold; Top 500 is a leaderboard",
+      "topCapped": "the visible rank stops at Champion 1",
+      "hiddenRating": "Blizzard: Rank and MMR are 'linked'; MMR not exposed",
+      "reset": "full reset to Unranked every 3 seasons (latest 2026-02-10). Season 9 (2024) decayed MMR toward Gold 3",
+      "sources": [
+        "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/2/",
+        "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2024/02"
+      ]
+    },
+    {
+      "game": "Marvel Rivals",
+      "shown": "rank points; Bronze 3 to Celestial 1, then Eternity and One Above All",
+      "bottom": "Bronze 3; a Chrono Shield (Gold and below) absorbs a demotion",
+      "top": "Eternity is a points leaderboard; One Above All is the top 500 at season end (guides)",
+      "topCapped": "unverified",
+      "hiddenRating": "matchmaking balances a 'competitive score'; a separate hidden MMR isn't confirmed",
+      "reset": "a drop of several divisions at season start (9 in Season 2)",
+      "sources": [
+        "https://www.marvelrivals.com/gameupdate/20250401/41548_1223996.html",
+        "https://www.fragster.com/marvel-rivals-explains-matchmaking-after-community-backlash/"
+      ]
+    },
+    {
+      "game": "CS2 Premier",
+      "shown": "CS Rating, a number in colour bands (gold is 30,000+)",
+      "bottom": "floor not documented; the lowest band is under 5,000",
+      "top": "colour bands plus regional and global leaderboards",
+      "topCapped": false,
+      "topExample": "world #1 at 39,238 (Season 5)",
+      "hiddenRating": "unknown; the rating at stake is shown before each match",
+      "reset": "each season the rating is hidden and recalibrated; 10 wins to show it",
+      "sources": ["https://www.pcgamer.com/counter-strike-2-ranks-premier/", "https://op.gg/cs2/leaderboards"]
+    },
+    {
+      "game": "FACEIT (CS2)",
+      "shown": "Elo, Levels 1-10 and Challenger",
+      "bottom": "Elo runs from 100; Level 1 is 100-500",
+      "top": "Level 10 is 2001+; Challenger is the top 1,000",
+      "topCapped": false,
+      "topExample": "EU #1 at 5,731 on the last day of Season 9",
+      "hiddenRating": "no: the Elo is the rating",
+      "reset": "soft Elo reset each season, cutting the top hardest 'to manage inflation', plus 10 placements",
+      "sources": [
+        "https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels",
+        "https://support.faceit.com/hc/en-us/articles/31384244731676-Season-10-Soft-Elo-Reset-FAQ"
+      ]
+    },
+    {
+      "game": "Dota 2",
+      "shown": "medal, MMR number and Rank Confidence, all visible",
+      "bottom": "Herald; floor unverified",
+      "top": "Immortal: an MMR medal plus a regional leaderboard place",
+      "topCapped": "not until patch 7.41e (2026-07-31), which compressed Immortals into 1-9,500 (coverage only)",
+      "hiddenRating": "no: the MMR is a visible Glicko-style rating",
+      "reset": "no documented seasonal reset (unverified)",
+      "sources": ["https://www.fragster.com/dota-2-patch-7-41e-immortal-mmr-reset/"]
+    },
+    {
+      "game": "Fortnite Ranked",
+      "shown": "rank and progress, Bronze I to Unreal",
+      "bottom": "Bronze I; you can't drop below Elite once you reach it that season",
+      "top": "Unreal, with a leaderboard; Unreal Legends needs 2,500+ Skill Rating and the top 500",
+      "topCapped": "unverified",
+      "hiddenRating": "a Skill Rating carries across resets; whether it's shown is unverified",
+      "reset": "partial reset every season",
+      "sources": ["https://www.epicgames.com/help/en-US/c-Category_Fortnite/c-Fortnite_Gameplay/how-do-i-play-fortnite-ranked-mode-a000086834"]
+    },
+    {
+      "game": "StarCraft II",
+      "shown": "MMR (visible since 3.4), league, ladder points",
+      "bottom": "Bronze; MMR floor unverified",
+      "top": "Grandmaster is the top 200 per region",
+      "topCapped": false,
+      "topExample": "EU #1 at 6,698 MMR, Grandmaster cutoff 4,788",
+      "hiddenRating": "no: the MMR is shown",
+      "reset": "ladder points each season; MMR carries over",
+      "sources": ["https://liquipedia.net/starcraft2/Battle.net_Leagues", "https://guildorder.com/sc2/grandmaster/eu"]
+    },
+    {
+      "game": "Hearthstone",
+      "shown": "ranks and stars; Legend shows a regional position",
+      "bottom": "floors every 5 ranks that hold for the season",
+      "top": "Legend, ordered by position, no points",
+      "topCapped": "no points at the top",
+      "hiddenRating": "yes: MMR drives matchmaking and the starting star bonus",
+      "reset": "MMR is 're-normalized', not reset",
+      "sources": ["https://us.forums.blizzard.com/en/hearthstone/t/faq-ranked-mode-overhaul-matchmaking/27937"]
+    },
+    {
+      "game": "FIDE",
+      "shown": "Elo",
+      "bottom": "1400 since 2024-03-01; below it you're listed as unrated, not clamped",
+      "top": "none (titles are separate)",
+      "topCapped": false,
+      "hiddenRating": "no",
+      "reset": "never; a one-off boost of 0.4 x (2000 - rating) for everyone under 2000 in March 2024, to fix deflation",
+      "sources": ["https://www.fide.com/new-fide-rating-and-title-regulations-come-into-effect/", "https://handbook.fide.com/chapter/B022024"]
+    },
+    {
+      "game": "Lichess",
+      "shown": "Glicko-2 rating",
+      "bottom": "clamped at 400 in the code; new players start at 1500",
+      "top": "none",
+      "topCapped": "clamped at 4000 in the code",
+      "hiddenRating": "no; the rating deviation is bounded 45-500",
+      "reset": "never",
+      "sources": ["https://github.com/lichess-org/lila/blob/master/modules/rating/src/main/Glicko.scala"]
+    }
+  ]
+}

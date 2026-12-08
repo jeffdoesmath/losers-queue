@@ -1,0 +1,4138 @@
+{
+  "cs2-premier": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "under 5,000",
+          "5,000s",
+          "10,000s",
+          "15,000s",
+          "20,000s",
+          "25,000s",
+          "30,000+"
+        ],
+        "divisions": 1,
+        "pointsPerDivision": 5000,
+        "divisionNames": null,
+        "shares": [
+          20.3,
+          23.3,
+          26.5,
+          19.7,
+          8.5,
+          1.8,
+          0.1
+        ],
+        "cutoffs": [
+          1049.6,
+          1250.3,
+          1451,
+          1657,
+          1878.1,
+          2122.7,
+          2427.2
+        ],
+        "bottom": 1049.6,
+        "top": 2427.2,
+        "shown": "rating",
+        "start": "rating",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.05,
+        "min": 5,
+        "max": 35
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "Counter-Strike 2: Premier, Season 5 (2026)",
+        "sourced": [
+          "The rank is the CS Rating itself, shown as a number in colour bands of 5,000.",
+          "Bands placed so a pool rated at its skill splits like Leetify's September 2026 users: 20.3 / 23.3 / 26.5 / 19.7 / 8.5 / 1.8 / 0.1% from under 5,000 to 30,000 and up (a tracker sample that leans toward engaged players)."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "The rating floor and the seasonal recalibration (10 wins to show a rating) are left out.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://www.pcgamer.com/counter-strike-2-ranks-premier/",
+          "https://www.esportstales.com/csgo/rank-distribution-and-percentage-of-players"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.9992,
+        "rankMedian": "10,000s",
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.93,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.9972,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.87,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.995,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.9913,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9896,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9891,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9893,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.99,
+        "rankMedian": "10,000s",
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "under 5,000"
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "under 5,000"
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "5,000s"
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "5,000s"
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "10,000s"
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "10,000s"
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "10,000s"
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "15,000s"
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "15,000s"
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "20,000s"
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 202
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "under 5,000",
+          "shown": 0.236,
+          "byRating": 0.236,
+          "bySkill": 0.2074
+        },
+        {
+          "tier": "5,000s",
+          "shown": 0.2074,
+          "byRating": 0.2074,
+          "bySkill": 0.2269
+        },
+        {
+          "tier": "10,000s",
+          "shown": 0.2297,
+          "byRating": 0.2297,
+          "bySkill": 0.2607
+        },
+        {
+          "tier": "15,000s",
+          "shown": 0.19,
+          "byRating": 0.19,
+          "bySkill": 0.2028
+        },
+        {
+          "tier": "20,000s",
+          "shown": 0.1024,
+          "byRating": 0.1024,
+          "bySkill": 0.0832
+        },
+        {
+          "tier": "25,000s",
+          "shown": 0.0313,
+          "byRating": 0.0313,
+          "bySkill": 0.0178
+        },
+        {
+          "tier": "30,000+",
+          "shown": 0.0032,
+          "byRating": 0.0032,
+          "bySkill": 0.0012
+        }
+      ],
+      "atZero": {
+        "share": 0.0994,
+        "ratingBelow": 156
+      }
+    }
+  },
+  "for-honor": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "points",
+        "rules": "forHonorDuel",
+        "start": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Diamond",
+          "Master"
+        ],
+        "divisions": 5,
+        "pointsPerDivision": 100,
+        "divisionNames": null
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "For Honor: Duel, Season 0 (September 2026)",
+        "sourced": [
+          "No placements: everyone starts at Bronze V, 0 points.",
+          "+20 a win; a loss costs 5 / 12 / 17 / 20 / 25 from Bronze to Diamond; +25 for each win after 3 in a row.",
+          "Bronze to Diamond in 5 divisions of 100, then Master. A loss can't drop you a rank unless you're at its floor."
+        ],
+        "assumed": [
+          "Matchmaking pairs players by their points: Ubisoft doesn't say what it uses.",
+          "Points can't go below 0, Master works like Diamond, and Grandmaster is left out."
+        ],
+        "sources": [
+          "https://www.ubisoft.com/en-us/game/for-honor/news-updates/4WKJhG6v6C9sbCOZkFZ6wG/ranked-faq",
+          "https://www.ubisoft.com/en-us/game/for-honor/news-updates/6YfWsQVp2nCMhStwYqAPu7/patch-notes-2701-for-honor"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1484.37395,
+      "sd": 323.0690056108711,
+      "skewness": 0.34017255942582564,
+      "min": 483,
+      "p1": 842,
+      "p10": 1072,
+      "p50": 1476,
+      "p90": 1920,
+      "p99": 2300,
+      "max": 2862.5,
+      "distinct": 1317
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "sortsBySkill": 0.4649,
+        "strongerWins": 0.8076,
+        "ratingMean": 10,
+        "ratingSd": 10,
+        "ratingP1": 0,
+        "ratingP50": 20,
+        "ratingP99": 20,
+        "rankSortsBySkill": 0.4649,
+        "rankMedian": "Bronze V",
+        "ratingSlope": 0.0154,
+        "topRight": 0.02,
+        "rankTopRight": 0.02,
+        "weakestTenthWins": 0.114
+      },
+      {
+        "round": 5,
+        "sortsBySkill": 0.7542,
+        "strongerWins": 0.8031,
+        "ratingMean": 50,
+        "ratingSd": 43,
+        "ratingP1": 0,
+        "ratingP50": 50,
+        "ratingP99": 150,
+        "rankSortsBySkill": 0.7542,
+        "rankMedian": "Bronze V",
+        "ratingSlope": 0.1023,
+        "topRight": 0.09,
+        "rankTopRight": 0.09,
+        "weakestTenthWins": 0.1275
+      },
+      {
+        "round": 10,
+        "sortsBySkill": 0.8462,
+        "strongerWins": 0.7744,
+        "ratingMean": 102,
+        "ratingSd": 77,
+        "ratingP1": 0,
+        "ratingP50": 85,
+        "ratingP99": 330,
+        "rankSortsBySkill": 0.8462,
+        "rankMedian": "Bronze V",
+        "ratingSlope": 0.2098,
+        "topRight": 0.34,
+        "rankTopRight": 0.34,
+        "weakestTenthWins": 0.177
+      },
+      {
+        "round": 25,
+        "sortsBySkill": 0.9316,
+        "strongerWins": 0.7275,
+        "ratingMean": 242,
+        "ratingSd": 133,
+        "ratingP1": 5,
+        "ratingP50": 225,
+        "ratingP99": 604,
+        "rankSortsBySkill": 0.9316,
+        "rankMedian": "Bronze III",
+        "ratingSlope": 0.4092,
+        "topRight": 0.6,
+        "rankTopRight": 0.6,
+        "weakestTenthWins": 0.2719
+      },
+      {
+        "round": 50,
+        "sortsBySkill": 0.9547,
+        "strongerWins": 0.6823,
+        "ratingMean": 452,
+        "ratingSd": 173,
+        "ratingP1": 85,
+        "ratingP50": 450,
+        "ratingP99": 898,
+        "rankSortsBySkill": 0.9547,
+        "rankMedian": "Bronze I",
+        "ratingSlope": 0.5495,
+        "topRight": 0.64,
+        "rankTopRight": 0.64,
+        "weakestTenthWins": 0.3719
+      },
+      {
+        "round": 100,
+        "sortsBySkill": 0.9618,
+        "strongerWins": 0.6622,
+        "ratingMean": 774,
+        "ratingSd": 218,
+        "ratingP1": 345,
+        "ratingP50": 755,
+        "ratingP99": 1346,
+        "rankSortsBySkill": 0.9618,
+        "rankMedian": "Silver III",
+        "ratingSlope": 0.6959,
+        "topRight": 0.74,
+        "rankTopRight": 0.74,
+        "weakestTenthWins": 0.405
+      },
+      {
+        "round": 200,
+        "sortsBySkill": 0.9677,
+        "strongerWins": 0.6416,
+        "ratingMean": 1204,
+        "ratingSd": 281,
+        "ratingP1": 609,
+        "ratingP50": 1180,
+        "ratingP99": 1930,
+        "rankSortsBySkill": 0.9677,
+        "rankMedian": "Gold IV",
+        "ratingSlope": 0.9026,
+        "topRight": 0.72,
+        "rankTopRight": 0.72,
+        "weakestTenthWins": 0.4256
+      },
+      {
+        "round": 300,
+        "sortsBySkill": 0.9728,
+        "strongerWins": 0.629,
+        "ratingMean": 1484,
+        "ratingSd": 323,
+        "ratingP1": 842,
+        "ratingP50": 1476,
+        "ratingP99": 2300,
+        "rankSortsBySkill": 0.9728,
+        "rankMedian": "Gold I",
+        "ratingSlope": 1.0441,
+        "topRight": 0.72,
+        "rankTopRight": 0.72,
+        "weakestTenthWins": 0.4347
+      }
+    ],
+    "strongerWins": 0.6534,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 983,
+        "winRate": 0.4039,
+        "opponentSkillGap": 86,
+        "rank": "Gold V"
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1146,
+        "winRate": 0.4477,
+        "opponentSkillGap": 46,
+        "rank": "Gold IV"
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1254,
+        "winRate": 0.4692,
+        "opponentSkillGap": 25,
+        "rank": "Gold III"
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1348,
+        "winRate": 0.4852,
+        "opponentSkillGap": 12,
+        "rank": "Gold II"
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1431,
+        "winRate": 0.4979,
+        "opponentSkillGap": 1,
+        "rank": "Gold I"
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1511,
+        "winRate": 0.5098,
+        "opponentSkillGap": -8,
+        "rank": "Platinum V"
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1592,
+        "winRate": 0.5222,
+        "opponentSkillGap": -20,
+        "rank": "Platinum V"
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1686,
+        "winRate": 0.5352,
+        "opponentSkillGap": -32,
+        "rank": "Platinum IV"
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1825,
+        "winRate": 0.5511,
+        "opponentSkillGap": -43,
+        "rank": "Platinum II"
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2068,
+        "winRate": 0.5779,
+        "opponentSkillGap": -68,
+        "rank": "Diamond V"
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5076,
+          "games": 381993
+        },
+        {
+          "len": 2,
+          "rate": 0.5003,
+          "games": 193261
+        },
+        {
+          "len": 3,
+          "rate": 0.4935,
+          "games": 96367
+        },
+        {
+          "len": 4,
+          "rate": 0.4454,
+          "games": 47403
+        },
+        {
+          "len": 5,
+          "rate": 0.3974,
+          "games": 21046
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.5039,
+          "games": 381988
+        },
+        {
+          "len": 2,
+          "rate": 0.5147,
+          "games": 188905
+        },
+        {
+          "len": 3,
+          "rate": 0.5228,
+          "games": 91347
+        },
+        {
+          "len": 4,
+          "rate": 0.5346,
+          "games": 43451
+        },
+        {
+          "len": 5,
+          "rate": 0.5454,
+          "games": 20155
+        }
+      ],
+      "loseEightInARow": 0.306,
+      "belowStart": {
+        "atLeast90": 0,
+        "from40to60": 0
+      },
+      "neverBack": 0.469,
+      "opponentGap": {
+        "afterThreeLosses": 1.2,
+        "afterThreeWins": -3.6
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.9,
+    "topOnePercentRight": 0.72,
+    "topOnePercent": {
+      "heldBy": 738,
+      "shown": {
+        "heldBy": 738
+      }
+    },
+    "matchGap": {
+      "median": 45,
+      "p90": 112
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Bronze",
+          "shown": 0.0001
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.0461
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.4781
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.4085
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.0637
+        },
+        {
+          "tier": "Master",
+          "shown": 0.0035
+        }
+      ],
+      "atZero": {
+        "share": 0
+      }
+    },
+    "pointsByTier": [
+      {
+        "tier": "Bronze",
+        "win": 20,
+        "loss": 5,
+        "standStill": 0.1984,
+        "perGameAtHalf": 9.06
+      },
+      {
+        "tier": "Silver",
+        "win": 20,
+        "loss": 12,
+        "standStill": 0.3616,
+        "perGameAtHalf": 5.56
+      },
+      {
+        "tier": "Gold",
+        "win": 20,
+        "loss": 17,
+        "standStill": 0.4352,
+        "perGameAtHalf": 3.06
+      },
+      {
+        "tier": "Platinum",
+        "win": 20,
+        "loss": 20,
+        "standStill": 0.4696,
+        "perGameAtHalf": 1.56
+      },
+      {
+        "tier": "Diamond",
+        "win": 20,
+        "loss": 25,
+        "standStill": 0.5161,
+        "perGameAtHalf": -0.94
+      },
+      {
+        "tier": "Master",
+        "win": 12.5,
+        "loss": 12.5,
+        "standStill": 0.4566,
+        "perGameAtHalf": 1.56
+      }
+    ]
+  },
+  "league-of-legends": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Iron",
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Emerald",
+          "Diamond",
+          "Master"
+        ],
+        "divisions": 4,
+        "pointsPerDivision": 100,
+        "divisionNames": null,
+        "shares": [
+          3.9,
+          16,
+          20,
+          23,
+          18,
+          14,
+          4.1,
+          0.905
+        ],
+        "cutoffs": [
+          696.2,
+          971.4,
+          1246.6,
+          1423.5,
+          1599.2,
+          1763.1,
+          1993.2,
+          2209
+        ],
+        "bottom": 696.2,
+        "top": 2209,
+        "shown": "points",
+        "start": "rating",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.05,
+        "min": 5,
+        "max": 35
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "League of Legends: Solo/Duo, a season under way",
+        "sourced": [
+          "Iron to Diamond in 4 divisions of 100 LP, then Master with no top. LP stops at 0.",
+          "A hidden MMR picks opponents, and LP gains and losses lean toward it.",
+          "Tiers placed so a pool rated at its skill splits like LeagueOfGraphs' December 2026 sample: 3.9 / 16 / 20 / 23 / 18 / 14 / 4.1% from Iron to Diamond, Master and up 0.9% (a tracker sample, data/distributions.json)."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "LP per game: 20 when rank and MMR agree, 5 to 35 otherwise.",
+          "Grandmaster and Challenger seat limits, decay and demotion buffers are left out.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp",
+          "https://support.riotgames.com/en-us/league-of-legends/gameplay/placements-promotions-series-demotions-and-decay",
+          "https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.9995,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.91,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.9977,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.87,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.9958,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.9923,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9906,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9901,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9903,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.991,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Iron I",
+        "rankByRating": "Iron I",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Bronze II",
+        "rankByRating": "Bronze II",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Silver IV",
+        "rankByRating": "Silver IV",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Silver II",
+        "rankByRating": "Silver II",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold IV",
+        "rankByRating": "Gold IV",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Gold II",
+        "rankByRating": "Gold II",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum IV",
+        "rankByRating": "Platinum IV",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Platinum I",
+        "rankByRating": "Platinum I",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Emerald III",
+        "rankByRating": "Emerald III",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Diamond III",
+        "rankByRating": "Diamond III",
+        "rankCaughtUp": 0
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 203
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Iron",
+          "shown": 0.0684,
+          "byRating": 0.0634,
+          "bySkill": 0.0395
+        },
+        {
+          "tier": "Bronze",
+          "shown": 0.1622,
+          "byRating": 0.1691,
+          "bySkill": 0.165
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.183,
+          "byRating": 0.181,
+          "bySkill": 0.1936
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.1941,
+          "byRating": 0.1954,
+          "bySkill": 0.2284
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.1689,
+          "byRating": 0.1656,
+          "bySkill": 0.1818
+        },
+        {
+          "tier": "Emerald",
+          "shown": 0.1442,
+          "byRating": 0.1501,
+          "bySkill": 0.1432
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.059,
+          "byRating": 0.0566,
+          "bySkill": 0.0408
+        },
+        {
+          "tier": "Master",
+          "shown": 0.0202,
+          "byRating": 0.0188,
+          "bySkill": 0.0077
+        }
+      ],
+      "atZero": {
+        "share": 0.0051,
+        "ratingBelow": 109
+      },
+      "withinADivisionOfRating": {
+        "atTheEnd": 1,
+        "everyone": 1,
+        "gamesMedian": 0
+      }
+    }
+  },
+  "league-ranked-rush": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Iron",
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Emerald",
+          "Diamond",
+          "Master"
+        ],
+        "divisions": 4,
+        "pointsPerDivision": 100,
+        "divisionNames": null,
+        "shares": [
+          3.9,
+          16,
+          20,
+          23,
+          18,
+          14,
+          4.1,
+          0.905
+        ],
+        "cutoffs": [
+          696.2,
+          971.4,
+          1246.6,
+          1423.5,
+          1599.2,
+          1763.1,
+          1993.2,
+          2209
+        ],
+        "bottom": 696.2,
+        "top": 2209,
+        "shown": "points",
+        "start": "bottom",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.1,
+        "min": 5,
+        "max": 70
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "League of Legends: Ranked Rush (January 2027)",
+        "sourced": [
+          "Everyone's shown rank goes to Iron IV 0 LP; MMR is kept; LP gains are larger than usual.",
+          "Iron to Diamond in 4 divisions of 100 LP, then Master. LP stops at 0.",
+          "Tiers placed on LeagueOfGraphs' December 2026 shares, as in the League preset."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "How much larger the gains are: up to 70 LP a game instead of 35, and twice the pull toward the MMR.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://www.leagueoflegends.com/en-us/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/",
+          "https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp",
+          "https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.0691,
+        "rankMedian": "Iron IV",
+        "rankBehind": 13.6,
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.01,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.1501,
+        "rankMedian": "Iron III",
+        "rankBehind": 12.3,
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.02,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.2424,
+        "rankMedian": "Iron I",
+        "rankBehind": 10.7,
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.02,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.6064,
+        "rankMedian": "Bronze I",
+        "rankBehind": 6.5,
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.05,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9515,
+        "rankMedian": "Gold III",
+        "rankBehind": 1.8,
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.16,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9898,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.99,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.9908,
+        "rankMedian": "Gold III",
+        "rankBehind": 0,
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Iron I",
+        "rankByRating": "Iron I",
+        "rankCaughtUp": 18
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Bronze II",
+        "rankByRating": "Bronze II",
+        "rankCaughtUp": 26
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Silver IV",
+        "rankByRating": "Silver IV",
+        "rankCaughtUp": 32
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Silver II",
+        "rankByRating": "Silver II",
+        "rankCaughtUp": 38
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold IV",
+        "rankByRating": "Gold IV",
+        "rankCaughtUp": 44
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Gold II",
+        "rankByRating": "Gold II",
+        "rankCaughtUp": 49
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum IV",
+        "rankByRating": "Platinum IV",
+        "rankCaughtUp": 54
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Platinum I",
+        "rankByRating": "Platinum I",
+        "rankCaughtUp": 60
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Emerald III",
+        "rankByRating": "Emerald III",
+        "rankCaughtUp": 66
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Diamond III",
+        "rankByRating": "Diamond III",
+        "rankCaughtUp": 74
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 1218
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Iron",
+          "shown": 0.066,
+          "byRating": 0.0634,
+          "bySkill": 0.0395
+        },
+        {
+          "tier": "Bronze",
+          "shown": 0.1636,
+          "byRating": 0.1691,
+          "bySkill": 0.165
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.1843,
+          "byRating": 0.181,
+          "bySkill": 0.1936
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.1942,
+          "byRating": 0.1954,
+          "bySkill": 0.2284
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.1688,
+          "byRating": 0.1656,
+          "bySkill": 0.1818
+        },
+        {
+          "tier": "Emerald",
+          "shown": 0.1458,
+          "byRating": 0.1501,
+          "bySkill": 0.1432
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.0577,
+          "byRating": 0.0566,
+          "bySkill": 0.0408
+        },
+        {
+          "tier": "Master",
+          "shown": 0.0196,
+          "byRating": 0.0188,
+          "bySkill": 0.0077
+        }
+      ],
+      "atZero": {
+        "share": 0.0056,
+        "ratingBelow": 104
+      },
+      "withinADivisionOfRating": {
+        "atTheEnd": 1,
+        "everyone": 1,
+        "gamesMedian": 46
+      }
+    }
+  },
+  "overwatch-2": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Diamond",
+          "Master",
+          "Grandmaster",
+          "Champion"
+        ],
+        "divisions": 5,
+        "pointsPerDivision": 100,
+        "divisionNames": [
+          "5",
+          "4",
+          "3",
+          "2",
+          "1"
+        ],
+        "shares": [
+          2.4,
+          12.6,
+          31.7,
+          34.9,
+          14.9,
+          3.2,
+          0.3,
+          0.1
+        ],
+        "cutoffs": [
+          624.5,
+          906.7,
+          1188.9,
+          1474.8,
+          1769.1,
+          2039.9,
+          2295.7,
+          2427.2
+        ],
+        "bottom": 624.5,
+        "top": 2427.2,
+        "shown": "rating",
+        "start": "rating",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.05,
+        "min": 5,
+        "max": 35
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "Overwatch 2: competitive, Season 17 (2025)",
+        "sourced": [
+          "Bronze to Champion in divisions 5 to 1 (before Emerald was added in August 2026).",
+          "Tiers placed so a pool rated at its skill splits like Blizzard's Season 17 numbers: 2.4 / 12.6 / 31.7 / 34.9 / 14.9 / 3.2 / 0.3 / 0.1% from Bronze to Champion."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "The rank is a band of the MMR. Blizzard only says the two are linked.",
+          "Champion is one open top tier, and Demotion Protection is left out.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://overwatch.blizzard.com/en-us/news/24224365/",
+          "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/2/"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.9994,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.93,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.9973,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.87,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.9952,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.9915,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9898,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9894,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9897,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.9905,
+        "rankMedian": "Platinum 5",
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Silver 5"
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Silver 1"
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Gold 4"
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Gold 2"
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold 1"
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Platinum 4"
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum 3"
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Platinum 1"
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Diamond 4"
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Master 5"
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 202
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Bronze",
+          "shown": 0.0421,
+          "byRating": 0.0421,
+          "bySkill": 0.0236
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.1442,
+          "byRating": 0.1442,
+          "bySkill": 0.1298
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.282,
+          "byRating": 0.282,
+          "bySkill": 0.3106
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.3117,
+          "byRating": 0.3117,
+          "bySkill": 0.3501
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.1621,
+          "byRating": 0.1621,
+          "bySkill": 0.15
+        },
+        {
+          "tier": "Master",
+          "shown": 0.0482,
+          "byRating": 0.0482,
+          "bySkill": 0.0329
+        },
+        {
+          "tier": "Grandmaster",
+          "shown": 0.0065,
+          "byRating": 0.0065,
+          "bySkill": 0.0018
+        },
+        {
+          "tier": "Champion",
+          "shown": 0.0032,
+          "byRating": 0.0032,
+          "bySkill": 0.0012
+        }
+      ],
+      "atZero": {
+        "share": 0.0051,
+        "ratingBelow": 108
+      }
+    }
+  },
+  "rainbow-six-siege-ranked-2": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Copper",
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Emerald",
+          "Diamond",
+          "Champion"
+        ],
+        "divisions": 5,
+        "pointsPerDivision": 100,
+        "divisionNames": null,
+        "shares": null,
+        "cutoffs": [
+          884,
+          1073.4,
+          1262.9,
+          1452.3,
+          1641.7,
+          1831.1,
+          2020.6,
+          2210
+        ],
+        "bottom": 884,
+        "top": 2210,
+        "shown": "points",
+        "start": "bottom",
+        "perGame": 40,
+        "perLoss": 30,
+        "pull": 0.05,
+        "min": 9,
+        "max": 80
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "Rainbow Six Siege: Ranked 2.0 (2022-2026)",
+        "sourced": [
+          "Each season everyone starts at Copper 5 and the hidden skill is kept.",
+          "Copper, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Champion; 100 RP a division.",
+          "Ubisoft's examples: a player whose rank matches their skill gets about +40 / -30 RP; far below it, up to +80 and as little as -9.",
+          "Ubisoft found players reached their skill's rank near mid-season, then peaked 1-2 divisions above it."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "5 divisions a tier, V to I: the post names Copper 5 and Silver II but doesn't give the count.",
+          "Where the tiers sit: League's placement (Copper V at the 2nd percentile of skill, Champion from the 99.1st), as Ubisoft published no distribution.",
+          "How fast RP is pulled toward the hidden skill (5% of the gap a game). The rank settles (40 - 30) / (2 x 5%) = 100 RP, one division, above the skill; a weaker pull would put it higher.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1iJmqRLqYaCkhFJlhOEGYa/y7s4-ranked-20-update",
+          "https://www.ubisoft.com/pl-pl/game/rainbow-six/siege/news-updates/51HYg7wtev23dRtHf3nLcR/ranked-20-y7s4-findings"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.1244,
+        "rankMedian": "Copper V",
+        "rankBehind": 15.9,
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.01,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.2312,
+        "rankMedian": "Copper IV",
+        "rankBehind": 14.5,
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.02,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.3289,
+        "rankMedian": "Copper II",
+        "rankBehind": 12.9,
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.02,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.6125,
+        "rankMedian": "Bronze II",
+        "rankBehind": 8.3,
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.05,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9322,
+        "rankMedian": "Silver I",
+        "rankBehind": 2.8,
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.16,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9862,
+        "rankMedian": "Gold III",
+        "rankBehind": -0.7,
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.8,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9875,
+        "rankMedian": "Gold III",
+        "rankBehind": -1,
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.9885,
+        "rankMedian": "Gold III",
+        "rankBehind": -1,
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.81,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Copper III",
+        "rankByRating": "Copper IV",
+        "rankCaughtUp": 15
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Bronze III",
+        "rankByRating": "Bronze IV",
+        "rankCaughtUp": 32
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Silver IV",
+        "rankByRating": "Silver V",
+        "rankCaughtUp": 40
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Silver II",
+        "rankByRating": "Silver III",
+        "rankCaughtUp": 46
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold IV",
+        "rankByRating": "Gold V",
+        "rankCaughtUp": 52
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Gold II",
+        "rankByRating": "Gold III",
+        "rankCaughtUp": 57
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum V",
+        "rankByRating": "Gold I",
+        "rankCaughtUp": 62
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Platinum II",
+        "rankByRating": "Platinum III",
+        "rankCaughtUp": 68
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Emerald IV",
+        "rankByRating": "Emerald V",
+        "rankCaughtUp": 75
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Diamond III",
+        "rankByRating": "Diamond IV",
+        "rankCaughtUp": 86
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 1222
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Copper",
+          "shown": 0.0968,
+          "byRating": 0.1118,
+          "bySkill": 0.0805
+        },
+        {
+          "tier": "Bronze",
+          "shown": 0.122,
+          "byRating": 0.137,
+          "bySkill": 0.1384
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.1864,
+          "byRating": 0.1964,
+          "bySkill": 0.2171
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.2078,
+          "byRating": 0.2129,
+          "bySkill": 0.2427
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.1845,
+          "byRating": 0.1724,
+          "bySkill": 0.1886
+        },
+        {
+          "tier": "Emerald",
+          "shown": 0.1195,
+          "byRating": 0.106,
+          "bySkill": 0.0921
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.0555,
+          "byRating": 0.045,
+          "bySkill": 0.033
+        },
+        {
+          "tier": "Champion",
+          "shown": 0.0275,
+          "byRating": 0.0185,
+          "bySkill": 0.0076
+        }
+      ],
+      "atZero": {
+        "share": 0.0139,
+        "ratingBelow": 180
+      },
+      "withinADivisionOfRating": {
+        "atTheEnd": 0.4986,
+        "everyone": 1,
+        "gamesMedian": 55
+      }
+    }
+  },
+  "rocket-league-doubles": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Diamond",
+          "Champion",
+          "Grand Champion",
+          "Supersonic Legend"
+        ],
+        "divisions": 3,
+        "pointsPerDivision": 100,
+        "divisionNames": [
+          "I",
+          "II",
+          "III"
+        ],
+        "shares": [
+          6.96,
+          17.71,
+          27.86,
+          22.42,
+          16.18,
+          7.67,
+          1.16,
+          0.04
+        ],
+        "cutoffs": [
+          818.3,
+          1056.4,
+          1294.5,
+          1519,
+          1701.9,
+          1904.6,
+          2177.1,
+          2505.8
+        ],
+        "bottom": 818.3,
+        "top": 2505.8,
+        "shown": "rating",
+        "start": "rating",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.05,
+        "min": 5,
+        "max": 35
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "Rocket League: Doubles, Season 23 (2026)",
+        "sourced": [
+          "The rank is a band of the MMR (shown as a number since Season 22), not points on top of it.",
+          "Tiers placed so a pool rated at its skill splits like Psyonix's Season 23 Doubles numbers: 7.0 / 17.7 / 27.9 / 22.4 / 16.2 / 7.7 / 1.2 / 0.04% from Bronze to Supersonic Legend."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "Each tier's I, II and III split its MMR band evenly; the four divisions inside each are left out.",
+          "No seasonal soft reset: this is one season under way.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://www.rocketleague.com/rundown",
+          "https://www.epicgames.com/help/en-US/c-Category_RocketLeague/a000084481",
+          "https://store.epicgames.com/news/rocket-league-season-22-whats-new-visible-mmr"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.9994,
+        "rankMedian": "Gold III",
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.93,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.9973,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.87,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.9952,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.84,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.9915,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9898,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9894,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9897,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.85,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.9905,
+        "rankMedian": "Gold III",
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Bronze II"
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Silver II"
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Silver III"
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Gold I"
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold III"
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Platinum I"
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum II"
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Diamond I"
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Diamond III"
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Champion II"
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 202
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Bronze",
+          "shown": 0.102,
+          "byRating": 0.102,
+          "bySkill": 0.0719
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.1766,
+          "byRating": 0.1766,
+          "bySkill": 0.1795
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.2421,
+          "byRating": 0.2421,
+          "bySkill": 0.2718
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.2006,
+          "byRating": 0.2006,
+          "bySkill": 0.223
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.1606,
+          "byRating": 0.1606,
+          "bySkill": 0.1662
+        },
+        {
+          "tier": "Champion",
+          "shown": 0.0938,
+          "byRating": 0.0938,
+          "bySkill": 0.0763
+        },
+        {
+          "tier": "Grand Champion",
+          "shown": 0.0227,
+          "byRating": 0.0227,
+          "bySkill": 0.0111
+        },
+        {
+          "tier": "Supersonic Legend",
+          "shown": 0.0016,
+          "byRating": 0.0016,
+          "bySkill": 0.0002
+        }
+      ],
+      "atZero": {
+        "share": 0.0232,
+        "ratingBelow": 128
+      }
+    }
+  },
+  "valorant": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "glicko2",
+        "start": "skill",
+        "deviation": null,
+        "tau": 0.5,
+        "volatility": 0.06,
+        "minDeviation": 0
+      },
+      "ranks": {
+        "tiers": [
+          "Iron",
+          "Bronze",
+          "Silver",
+          "Gold",
+          "Platinum",
+          "Diamond",
+          "Ascendant",
+          "Immortal"
+        ],
+        "divisions": 3,
+        "pointsPerDivision": 100,
+        "divisionNames": [
+          "1",
+          "2",
+          "3"
+        ],
+        "shares": [
+          4.31,
+          13.88,
+          19.04,
+          22.37,
+          19.31,
+          13.13,
+          6.48,
+          1.48
+        ],
+        "cutoffs": [
+          743,
+          985.3,
+          1227.6,
+          1402.3,
+          1572.9,
+          1741,
+          1922.3,
+          2152.6
+        ],
+        "bottom": 743,
+        "top": 2152.6,
+        "shown": "points",
+        "start": "rating",
+        "perGame": 20,
+        "perLoss": null,
+        "pull": 0.05,
+        "min": 5,
+        "max": 35
+      },
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 1,
+      "about": {
+        "name": "Valorant: competitive, an act under way",
+        "sourced": [
+          "Iron to Ascendant in 3 divisions, 100 RR to promote; Immortal and Radiant go by leaderboard RR, so here they are one open top tier.",
+          "A hidden MMR sets RR gains and losses.",
+          "Tiers placed so a pool rated at its skill splits like vstats.gg's V26 Act 6 sample: 4.3 / 13.9 / 19.0 / 22.4 / 19.3 / 13.1 / 6.5% from Iron to Ascendant, Immortal and Radiant 1.5% (a tracker sample from the Riot API)."
+        ],
+        "assumed": [
+          "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+          "RR per game: 20 when rank and MMR agree, 5 to 35 otherwise. Riot gives no numbers.",
+          "Rank Shields and demoting only after a loss at 0 RR are left out; here a loss just goes below the division.",
+          "Games are played 1 vs 1 here; the real queue is teams."
+        ],
+        "sources": [
+          "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-iron-through-ascendant-ranks",
+          "https://support.riotgames.com/en-us/valorant/gameplay/rank-rating-rr-for-immortal-and-radiant-ranks",
+          "https://www.pcgamer.com/all-valorant-ranks-list/",
+          "https://www.vstats.gg/ranks"
+        ]
+      }
+    },
+    "skills": {
+      "mean": 1499.184500244186,
+      "sd": 300.297235649291,
+      "skewness": -0.011414742505330765,
+      "min": 414.9848570939023,
+      "p1": 815.0872085366768,
+      "p10": 1106.5674512088017,
+      "p50": 1501.5331802761937,
+      "p90": 1882.612700507542,
+      "p99": 2187.021780791473,
+      "max": 2560.7103804064104,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.1676044268424,
+      "sd": 344.5907547546702,
+      "skewness": -0.009684751209166922,
+      "min": 251.80741924533845,
+      "p1": 697.6301111726633,
+      "p10": 1051.4647380802132,
+      "p50": 1501.9871728555656,
+      "p90": 1938.2209167178041,
+      "p99": 2288.9059409306296,
+      "max": 2730.4196927494772,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "deviation": 60,
+        "sortsBySkill": 0.9994,
+        "strongerWins": 0.5776,
+        "ratingMean": 1499,
+        "ratingSd": 300,
+        "ratingP1": 814,
+        "ratingP50": 1503,
+        "ratingP99": 2188,
+        "rankSortsBySkill": 0.9992,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 0.9999,
+        "topRight": 0.93,
+        "rankTopRight": 0.9,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 5,
+        "deviation": 60,
+        "sortsBySkill": 0.9973,
+        "strongerWins": 0.5804,
+        "ratingMean": 1499,
+        "ratingSd": 301,
+        "ratingP1": 815,
+        "ratingP50": 1501,
+        "ratingP99": 2187,
+        "rankSortsBySkill": 0.9964,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0005,
+        "topRight": 0.87,
+        "rankTopRight": 0.86,
+        "weakestTenthWins": 0.476
+      },
+      {
+        "round": 10,
+        "deviation": 61,
+        "sortsBySkill": 0.9952,
+        "strongerWins": 0.5859,
+        "ratingMean": 1499,
+        "ratingSd": 302,
+        "ratingP1": 808,
+        "ratingP50": 1501,
+        "ratingP99": 2192,
+        "rankSortsBySkill": 0.9939,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0013,
+        "topRight": 0.84,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.4774
+      },
+      {
+        "round": 25,
+        "deviation": 61,
+        "sortsBySkill": 0.9915,
+        "strongerWins": 0.5922,
+        "ratingMean": 1499,
+        "ratingSd": 305,
+        "ratingP1": 806,
+        "ratingP50": 1502,
+        "ratingP99": 2195,
+        "rankSortsBySkill": 0.9898,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0063,
+        "topRight": 0.86,
+        "rankTopRight": 0.82,
+        "weakestTenthWins": 0.474
+      },
+      {
+        "round": 50,
+        "deviation": 61,
+        "sortsBySkill": 0.9898,
+        "strongerWins": 0.5973,
+        "ratingMean": 1499,
+        "ratingSd": 309,
+        "ratingP1": 787,
+        "ratingP50": 1503,
+        "ratingP99": 2204,
+        "rankSortsBySkill": 0.9885,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0188,
+        "topRight": 0.83,
+        "rankTopRight": 0.8,
+        "weakestTenthWins": 0.468
+      },
+      {
+        "round": 100,
+        "deviation": 61,
+        "sortsBySkill": 0.9894,
+        "strongerWins": 0.5976,
+        "ratingMean": 1499,
+        "ratingSd": 317,
+        "ratingP1": 764,
+        "ratingP50": 1501,
+        "ratingP99": 2223,
+        "rankSortsBySkill": 0.9883,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0444,
+        "topRight": 0.85,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.4686
+      },
+      {
+        "round": 200,
+        "deviation": 61,
+        "sortsBySkill": 0.9897,
+        "strongerWins": 0.5962,
+        "ratingMean": 1499,
+        "ratingSd": 331,
+        "ratingP1": 740,
+        "ratingP50": 1502,
+        "ratingP99": 2254,
+        "rankSortsBySkill": 0.9886,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.0926,
+        "topRight": 0.85,
+        "rankTopRight": 0.83,
+        "weakestTenthWins": 0.4702
+      },
+      {
+        "round": 300,
+        "deviation": 61,
+        "sortsBySkill": 0.9905,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 345,
+        "ratingP1": 698,
+        "ratingP50": 1502,
+        "ratingP99": 2289,
+        "rankSortsBySkill": 0.9895,
+        "rankMedian": "Gold 2",
+        "rankBehind": 0,
+        "ratingSlope": 1.1374,
+        "topRight": 0.82,
+        "rankTopRight": 0.8,
+        "weakestTenthWins": 0.4704
+      }
+    ],
+    "strongerWins": 0.5948,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 973,
+        "rating": 900,
+        "winRate": 0.4702,
+        "opponentSkillGap": 22,
+        "rank": "Iron 3",
+        "rankByRating": "Iron 3",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1139,
+        "winRate": 0.4832,
+        "opponentSkillGap": 12,
+        "rank": "Bronze 2",
+        "rankByRating": "Bronze 2",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1266,
+        "winRate": 0.4894,
+        "opponentSkillGap": 8,
+        "rank": "Silver 1",
+        "rankByRating": "Silver 1",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 4,
+        "skill": 1382,
+        "rating": 1364,
+        "winRate": 0.4932,
+        "opponentSkillGap": 4,
+        "rank": "Silver 3",
+        "rankByRating": "Silver 3",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 5,
+        "skill": 1464,
+        "rating": 1458,
+        "winRate": 0.4975,
+        "opponentSkillGap": 1,
+        "rank": "Gold 1",
+        "rankByRating": "Gold 1",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 6,
+        "skill": 1540,
+        "rating": 1547,
+        "winRate": 0.5019,
+        "opponentSkillGap": 0,
+        "rank": "Gold 3",
+        "rankByRating": "Gold 3",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 7,
+        "skill": 1618,
+        "rating": 1633,
+        "winRate": 0.506,
+        "opponentSkillGap": -4,
+        "rank": "Platinum 2",
+        "rankByRating": "Platinum 2",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 8,
+        "skill": 1707,
+        "rating": 1734,
+        "winRate": 0.511,
+        "opponentSkillGap": -8,
+        "rank": "Platinum 3",
+        "rankByRating": "Platinum 3",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1856,
+        "winRate": 0.5176,
+        "opponentSkillGap": -13,
+        "rank": "Diamond 3",
+        "rankByRating": "Diamond 2",
+        "rankCaughtUp": 0
+      },
+      {
+        "decile": 10,
+        "skill": 2022,
+        "rating": 2095,
+        "winRate": 0.5299,
+        "opponentSkillGap": -22,
+        "rank": "Ascendant 3",
+        "rankByRating": "Ascendant 2",
+        "rankCaughtUp": 0
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 379765
+        },
+        {
+          "len": 2,
+          "rate": 0.4915,
+          "games": 189335
+        },
+        {
+          "len": 3,
+          "rate": 0.4885,
+          "games": 92760
+        },
+        {
+          "len": 4,
+          "rate": 0.4772,
+          "games": 45170
+        },
+        {
+          "len": 5,
+          "rate": 0.4755,
+          "games": 21482
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 379764
+        },
+        {
+          "len": 2,
+          "rate": 0.5066,
+          "games": 189363
+        },
+        {
+          "len": 3,
+          "rate": 0.5129,
+          "games": 93112
+        },
+        {
+          "len": 4,
+          "rate": 0.5206,
+          "games": 45204
+        },
+        {
+          "len": 5,
+          "rate": 0.5245,
+          "games": 21596
+        }
+      ],
+      "loseEightInARow": 0.3532,
+      "belowStart": {
+        "atLeast90": 0.0174,
+        "from40to60": 0.3772
+      },
+      "neverBack": 0.0002,
+      "opponentGap": {
+        "afterThreeLosses": 0.6,
+        "afterThreeWins": -0.3
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "settled": {
+      "deviation": 60.3,
+      "winMoves": 10.2706,
+      "likeEloK": 20.5
+    },
+    "topOnePercentRight": 0.82,
+    "topOnePercent": {
+      "heldBy": 202,
+      "shown": {
+        "heldBy": 244
+      }
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 114
+    },
+    "leash": {
+      "sd": 43.4,
+      "halfLife": 25.7
+    },
+    "ranks": {
+      "tiers": [
+        {
+          "tier": "Iron",
+          "shown": 0.0754,
+          "byRating": 0.0691,
+          "bySkill": 0.043
+        },
+        {
+          "tier": "Bronze",
+          "shown": 0.1418,
+          "byRating": 0.1481,
+          "bySkill": 0.1437
+        },
+        {
+          "tier": "Silver",
+          "shown": 0.1727,
+          "byRating": 0.1725,
+          "bySkill": 0.1847
+        },
+        {
+          "tier": "Gold",
+          "shown": 0.189,
+          "byRating": 0.1902,
+          "bySkill": 0.2207
+        },
+        {
+          "tier": "Platinum",
+          "shown": 0.1756,
+          "byRating": 0.176,
+          "bySkill": 0.1935
+        },
+        {
+          "tier": "Diamond",
+          "shown": 0.1355,
+          "byRating": 0.1362,
+          "bySkill": 0.137
+        },
+        {
+          "tier": "Ascendant",
+          "shown": 0.079,
+          "byRating": 0.0793,
+          "bySkill": 0.0642
+        },
+        {
+          "tier": "Immortal",
+          "shown": 0.031,
+          "byRating": 0.0286,
+          "bySkill": 0.0132
+        }
+      ],
+      "atZero": {
+        "share": 0.0069,
+        "ratingBelow": 123
+      },
+      "withinADivisionOfRating": {
+        "atTheEnd": 1,
+        "everyone": 1,
+        "gamesMedian": 0
+      }
+    }
+  }
+}

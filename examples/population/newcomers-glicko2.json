@@ -1,0 +1,1 @@
+{ "players": 10000, "rating": { "system": "glicko2" }, "joins": [{ "label": "newcomers", "perRound": 20, "skill": { "mean": 1200, "sd": 250 } }] }

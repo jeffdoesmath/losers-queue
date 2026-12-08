@@ -1,0 +1,36 @@
+{
+  "about": {
+    "name": "Rainbow Six Siege: Ranked 2.0 (2022-2026)",
+    "sourced": [
+      "Each season everyone starts at Copper 5 and the hidden skill is kept.",
+      "Copper, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Champion; 100 RP a division.",
+      "Ubisoft's examples: a player whose rank matches their skill gets about +40 / -30 RP; far below it, up to +80 and as little as -9.",
+      "Ubisoft found players reached their skill's rank near mid-season, then peaked 1-2 divisions above it."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "5 divisions a tier, V to I: the post names Copper 5 and Silver II but doesn't give the count.",
+      "Where the tiers sit: League's placement (Copper V at the 2nd percentile of skill, Champion from the 99.1st), as Ubisoft published no distribution.",
+      "How fast RP is pulled toward the hidden skill (5% of the gap a game). The rank settles (40 - 30) / (2 x 5%) = 100 RP, one division, above the skill; a weaker pull would put it higher.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1iJmqRLqYaCkhFJlhOEGYa/y7s4-ranked-20-update",
+      "https://www.ubisoft.com/pl-pl/game/rainbow-six/siege/news-updates/51HYg7wtev23dRtHf3nLcR/ranked-20-y7s4-findings"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "tiers": ["Copper", "Bronze", "Silver", "Gold", "Platinum", "Emerald", "Diamond", "Champion"],
+    "divisions": 5,
+    "pointsPerDivision": 100,
+    "start": "bottom",
+    "perGame": 40,
+    "perLoss": 30,
+    "min": 9,
+    "max": 80
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "about": {
+    "name": "For Honor: Duel, Season 0 (September 2026)",
+    "sourced": [
+      "No placements: everyone starts at Bronze V, 0 points.",
+      "+20 a win; a loss costs 5 / 12 / 17 / 20 / 25 from Bronze to Diamond; +25 for each win after 3 in a row.",
+      "Bronze to Diamond in 5 divisions of 100, then Master. A loss can't drop you a rank unless you're at its floor."
+    ],
+    "assumed": [
+      "Matchmaking pairs players by their points: Ubisoft doesn't say what it uses.",
+      "Points can't go below 0, Master works like Diamond, and Grandmaster is left out."
+    ],
+    "sources": [
+      "https://www.ubisoft.com/en-us/game/for-honor/news-updates/4WKJhG6v6C9sbCOZkFZ6wG/ranked-faq",
+      "https://www.ubisoft.com/en-us/game/for-honor/news-updates/6YfWsQVp2nCMhStwYqAPu7/patch-notes-2701-for-honor"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "points",
+    "start": 0
+  },
+  "ranks": {}
+}

@@ -1,0 +1,43 @@
+{
+  "about": "Share of ranked players in each tier, bottom to top, in percent. 'official' = published by the developer; 'tracker' = a sample a third-party site happened to see, which leans toward engaged players. Collected 2026-12-08.",
+  "rows": [
+    { "game": "Valorant", "when": "Episode 3 Act 1, August 2021", "source": "official", "note": "read off Riot's chart; Radiant left out",
+      "tiers": { "Iron": 14.4, "Bronze": 16.5, "Silver": 38.7, "Gold": 21.9, "Platinum": 5.5, "Diamond": 1.5, "Immortal": 0.5 },
+      "url": "https://playvalorant.com/en-us/news/dev/ask-valorant-aug-27" },
+    { "game": "Valorant", "when": "Episode 3 Act 2 target", "source": "official", "note": "a target, not a measurement",
+      "tiers": { "Iron": 4.9, "Bronze": 20.9, "Silver": 31.2, "Gold": 26.0, "Platinum": 12.2, "Diamond": 3.9, "Immortal": 0.9 },
+      "url": "https://playvalorant.com/en-us/news/dev/ask-valorant-aug-27" },
+    { "game": "Valorant", "when": "V26 Act 6, December 2026", "source": "tracker", "note": "vstats.gg, from the Riot API, sample size not given",
+      "tiers": { "Iron": 4.31, "Bronze": 13.88, "Silver": 19.04, "Gold": 22.37, "Platinum": 19.31, "Diamond": 13.13, "Ascendant": 6.48, "Immortal": 1.44, "Radiant": 0.04 },
+      "url": "https://www.vstats.gg/ranks" },
+    { "game": "League of Legends", "when": "December 2026, Solo/Duo, all regions", "source": "tracker", "note": "LeagueOfGraphs via Esports Tales",
+      "tiers": { "Iron": 3.9, "Bronze": 16, "Silver": 20, "Gold": 23, "Platinum": 18, "Emerald": 14, "Diamond": 4.1, "Master": 0.84, "Grandmaster": 0.046, "Challenger": 0.019 },
+      "url": "https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier" },
+    { "game": "League of Legends", "when": "historical, stated March 2026", "source": "official", "note": "one figure: Iron was 'around 14%'",
+      "tiers": { "Iron": 14 },
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-mmr-to-rank-distribution/" },
+    { "game": "Rocket League (Doubles)", "when": "Season 23, June-September 2026", "source": "official",
+      "tiers": { "Bronze": 6.96, "Silver": 17.71, "Gold": 27.86, "Platinum": 22.42, "Diamond": 16.18, "Champion": 7.67, "Grand Champion": 1.16, "Supersonic Legend": 0.04 },
+      "url": "https://www.rocketleague.com/rundown" },
+    { "game": "Rocket League (Standard)", "when": "Season 23", "source": "official", "note": "Supersonic Legend under 0.01, shown as 0.01",
+      "tiers": { "Bronze": 3.43, "Silver": 19.34, "Gold": 38.08, "Platinum": 23.63, "Diamond": 12.07, "Champion": 3.21, "Grand Champion": 0.23, "Supersonic Legend": 0.01 },
+      "url": "https://www.rocketleague.com/rundown" },
+    { "game": "Rocket League (Duel)", "when": "Season 23", "source": "official", "note": "Supersonic Legend under 0.01, shown as 0.01",
+      "tiers": { "Bronze": 5.87, "Silver": 20.56, "Gold": 43.52, "Platinum": 25.78, "Diamond": 3.82, "Champion": 0.41, "Grand Champion": 0.04, "Supersonic Legend": 0.01 },
+      "url": "https://www.rocketleague.com/rundown" },
+    { "game": "Overwatch 2", "when": "Season 17, July 2025", "source": "official", "note": "before the August 2026 Emerald change",
+      "tiers": { "Bronze": 2.4, "Silver": 12.6, "Gold": 31.7, "Platinum": 34.9, "Diamond": 14.9, "Master": 3.2, "Grandmaster": 0.3, "Champion": 0.1 },
+      "url": "https://overwatch.blizzard.com/en-us/news/24224365/" },
+    { "game": "CS2 Premier", "when": "September 2026, Season 5", "source": "tracker", "note": "Leetify users, summed from 1k buckets",
+      "tiers": { "<5k": 20.3, "5-10k": 23.3, "10-15k": 26.5, "15-20k": 19.7, "20-25k": 8.5, "25-30k": 1.8, "30k+": 0.1 },
+      "url": "https://www.esportstales.com/csgo/rank-distribution-and-percentage-of-players" }
+  ],
+  "playerBaseImproving": [
+    { "who": "Riot (League)", "said": "players have 'gotten much better since we introduced Ranked'; lower tiers recalibrated", "url": "https://leagueoflegends.com/en-au/news/dev/dev-ranked-2026/" },
+    { "who": "Riot (League)", "said": "in 2010 players were 'generally much more equal in skill'; everyone improved, the top fastest, so the gap widened", "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-mmr-to-rank-distribution/" },
+    { "who": "Riot (Valorant)", "said": "rank targets won't be exact because 'the community is always shifting in skill slightly'", "url": "https://playvalorant.com/en-us/news/dev/ask-valorant-aug-27" },
+    { "who": "Epic (Fortnite)", "said": "since launch, 'the range of player skill has grown considerably'", "url": "https://www.fortnite.com/news/fortnite-matchmaking-update-battle-royale?lang=en-US" },
+    { "who": "Strittmatter, Sunde & Zegners, PNAS 2020", "said": "engine-scored 24,000+ chess games 1890-2014: players born later play better at the same age", "url": "https://econpapers.repec.org/RePEc:nas:journl:v:117:y:2020:p:27255-27261" },
+    { "who": "Regan & Haworth, AAAI 2011", "said": "a given Elo meant the same engine-measured move quality across decades: little or no inflation", "url": "https://centaur.reading.ac.uk/19778/" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "players": 10000,
+  "matchmaker": { "type": "eomm" },
+  "season": { "warmup": 1000, "rounds": 300 }
+}

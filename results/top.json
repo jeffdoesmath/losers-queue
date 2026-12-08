@@ -1,0 +1,1541 @@
+{
+  "act": {
+    "scenario": {
+      "players": 10000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "elo",
+        "k": 32,
+        "start": "skill",
+        "floor": null
+      },
+      "ranks": null,
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 300,
+        "rounds": 300
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 3
+    },
+    "skills": {
+      "mean": 1499.3760100261056,
+      "sd": 302.39948759057063,
+      "skewness": -0.006380594201078938,
+      "min": 384.4195215853083,
+      "p1": 818.6203175729019,
+      "p10": 1109.862404586301,
+      "p50": 1503.0735342241207,
+      "p90": 1885.9574779869915,
+      "p99": 2204.744217613469,
+      "max": 2800.944572403894,
+      "distinct": 10000
+    },
+    "finalRatings": {
+      "mean": 1499.3760100261027,
+      "sd": 459.08892170486337,
+      "skewness": -0.005859739794197131,
+      "min": -275.85689118073157,
+      "p1": 445.1073804382095,
+      "p10": 911.0983850180169,
+      "p50": 1497.3906356510756,
+      "p90": 2087.1923410496393,
+      "p99": 2557.7806392445464,
+      "max": 3359.8904104146163,
+      "distinct": 10000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "sortsBySkill": 0.9864,
+        "strongerWins": 0.5964,
+        "ratingMean": 1499,
+        "ratingSd": 394,
+        "ratingP1": 594,
+        "ratingP50": 1500,
+        "ratingP99": 2416,
+        "ratingSlope": 1.2882,
+        "topRight": 0.82,
+        "weakestTenthWins": 0.471
+      },
+      {
+        "round": 5,
+        "sortsBySkill": 0.9866,
+        "strongerWins": 0.5946,
+        "ratingMean": 1499,
+        "ratingSd": 395,
+        "ratingP1": 592,
+        "ratingP50": 1500,
+        "ratingP99": 2426,
+        "ratingSlope": 1.2914,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.472
+      },
+      {
+        "round": 10,
+        "sortsBySkill": 0.9868,
+        "strongerWins": 0.5941,
+        "ratingMean": 1499,
+        "ratingSd": 397,
+        "ratingP1": 595,
+        "ratingP50": 1502,
+        "ratingP99": 2424,
+        "ratingSlope": 1.2954,
+        "topRight": 0.86,
+        "weakestTenthWins": 0.4714
+      },
+      {
+        "round": 25,
+        "sortsBySkill": 0.9868,
+        "strongerWins": 0.5938,
+        "ratingMean": 1499,
+        "ratingSd": 400,
+        "ratingP1": 582,
+        "ratingP50": 1503,
+        "ratingP99": 2434,
+        "ratingSlope": 1.3077,
+        "topRight": 0.83,
+        "weakestTenthWins": 0.4728
+      },
+      {
+        "round": 50,
+        "sortsBySkill": 0.9869,
+        "strongerWins": 0.5931,
+        "ratingMean": 1499,
+        "ratingSd": 406,
+        "ratingP1": 566,
+        "ratingP50": 1503,
+        "ratingP99": 2445,
+        "ratingSlope": 1.3275,
+        "topRight": 0.86,
+        "weakestTenthWins": 0.4732
+      },
+      {
+        "round": 100,
+        "sortsBySkill": 0.9874,
+        "strongerWins": 0.5914,
+        "ratingMean": 1499,
+        "ratingSd": 418,
+        "ratingP1": 536,
+        "ratingP50": 1498,
+        "ratingP99": 2467,
+        "ratingSlope": 1.3663,
+        "topRight": 0.87,
+        "weakestTenthWins": 0.4727
+      },
+      {
+        "round": 200,
+        "sortsBySkill": 0.9883,
+        "strongerWins": 0.5893,
+        "ratingMean": 1499,
+        "ratingSd": 439,
+        "ratingP1": 490,
+        "ratingP50": 1500,
+        "ratingP99": 2518,
+        "ratingSlope": 1.437,
+        "topRight": 0.84,
+        "weakestTenthWins": 0.4749
+      },
+      {
+        "round": 300,
+        "sortsBySkill": 0.9887,
+        "strongerWins": 0.5867,
+        "ratingMean": 1499,
+        "ratingSd": 459,
+        "ratingP1": 445,
+        "ratingP50": 1497,
+        "ratingP99": 2558,
+        "ratingSlope": 1.5025,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.4758
+      }
+    ],
+    "strongerWins": 0.5895,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 967,
+        "rating": 699,
+        "winRate": 0.4745,
+        "opponentSkillGap": 18
+      },
+      {
+        "decile": 2,
+        "skill": 1181,
+        "rating": 1022,
+        "winRate": 0.4848,
+        "opponentSkillGap": 12
+      },
+      {
+        "decile": 3,
+        "skill": 1292,
+        "rating": 1192,
+        "winRate": 0.49,
+        "opponentSkillGap": 8
+      },
+      {
+        "decile": 4,
+        "skill": 1384,
+        "rating": 1328,
+        "winRate": 0.4944,
+        "opponentSkillGap": 4
+      },
+      {
+        "decile": 5,
+        "skill": 1463,
+        "rating": 1441,
+        "winRate": 0.498,
+        "opponentSkillGap": 1
+      },
+      {
+        "decile": 6,
+        "skill": 1542,
+        "rating": 1559,
+        "winRate": 0.5015,
+        "opponentSkillGap": -2
+      },
+      {
+        "decile": 7,
+        "skill": 1619,
+        "rating": 1679,
+        "winRate": 0.5058,
+        "opponentSkillGap": -4
+      },
+      {
+        "decile": 8,
+        "skill": 1704,
+        "rating": 1803,
+        "winRate": 0.5095,
+        "opponentSkillGap": -7
+      },
+      {
+        "decile": 9,
+        "skill": 1813,
+        "rating": 1973,
+        "winRate": 0.5156,
+        "opponentSkillGap": -12
+      },
+      {
+        "decile": 10,
+        "skill": 2028,
+        "rating": 2296,
+        "winRate": 0.526,
+        "opponentSkillGap": -19
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.5003,
+          "games": 380223
+        },
+        {
+          "len": 2,
+          "rate": 0.4908,
+          "games": 189593
+        },
+        {
+          "len": 3,
+          "rate": 0.486,
+          "games": 92737
+        },
+        {
+          "len": 4,
+          "rate": 0.4789,
+          "games": 44909
+        },
+        {
+          "len": 5,
+          "rate": 0.4713,
+          "games": 21440
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.5018,
+          "games": 380229
+        },
+        {
+          "len": 2,
+          "rate": 0.5058,
+          "games": 188759
+        },
+        {
+          "len": 3,
+          "rate": 0.5101,
+          "games": 92967
+        },
+        {
+          "len": 4,
+          "rate": 0.5221,
+          "games": 45400
+        },
+        {
+          "len": 5,
+          "rate": 0.534,
+          "games": 21626
+        }
+      ],
+      "loseEightInARow": 0.3634,
+      "belowStart": {
+        "atLeast90": 0.1234,
+        "from40to60": 0.1844
+      },
+      "neverBack": 0.0196,
+      "opponentGap": {
+        "afterThreeLosses": 0.5,
+        "afterThreeWins": 0.1
+      },
+      "coin": {
+        "games": 300,
+        "loseEightInARow": 0.4423,
+        "belowStart": {
+          "atLeast90": 0.2097,
+          "from40to60": 0.1321
+        },
+        "neverBack": 0.046
+      }
+    },
+    "quitsPer1000Games": 29.7,
+    "topOnePercentRight": 0.85,
+    "topOnePercent": {
+      "heldBy": 210
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 115
+    },
+    "leash": {
+      "sd": 63.8,
+      "halfLife": 22
+    }
+  },
+  "fair-wider": {
+    "scenario": {
+      "players": 2000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "elo",
+        "k": 32,
+        "start": "skill",
+        "floor": null
+      },
+      "ranks": null,
+      "matchmaker": {
+        "type": "fair",
+        "window": 150,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 8000
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 2
+    },
+    "skills": {
+      "mean": 1510.5177061215588,
+      "sd": 309.89123421057633,
+      "skewness": 0.01696183201241868,
+      "min": 484.8932954626466,
+      "p1": 786.3673911958971,
+      "p10": 1115.0659326505438,
+      "p50": 1510.6205140480272,
+      "p90": 1908.2663267869093,
+      "p99": 2252.7247969734435,
+      "max": 2644.9506875975285,
+      "distinct": 2000
+    },
+    "finalRatings": {
+      "mean": 1510.5177061215572,
+      "sd": 377.5412329202581,
+      "skewness": -0.014156451475602365,
+      "min": 222.25172464771725,
+      "p1": 624.8031603581373,
+      "p10": 1018.3476169161661,
+      "p50": 1509.1263461437277,
+      "p90": 1999.3736123369981,
+      "p99": 2414.4966437796575,
+      "max": 2810.1788888426613,
+      "distinct": 2000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "sortsBySkill": 0.9988,
+        "strongerWins": 0.6868,
+        "ratingMean": 1511,
+        "ratingSd": 310,
+        "ratingP1": 781,
+        "ratingP50": 1513,
+        "ratingP99": 2264,
+        "ratingSlope": 1.0001,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.4
+      },
+      {
+        "round": 5,
+        "sortsBySkill": 0.9948,
+        "strongerWins": 0.6898,
+        "ratingMean": 1511,
+        "ratingSd": 312,
+        "ratingP1": 776,
+        "ratingP50": 1505,
+        "ratingP99": 2274,
+        "ratingSlope": 1.001,
+        "topRight": 1,
+        "weakestTenthWins": 0.3762
+      },
+      {
+        "round": 10,
+        "sortsBySkill": 0.9913,
+        "strongerWins": 0.6879,
+        "ratingMean": 1511,
+        "ratingSd": 313,
+        "ratingP1": 767,
+        "ratingP50": 1507,
+        "ratingP99": 2259,
+        "ratingSlope": 1.0024,
+        "topRight": 0.9,
+        "weakestTenthWins": 0.379
+      },
+      {
+        "round": 25,
+        "sortsBySkill": 0.986,
+        "strongerWins": 0.6938,
+        "ratingMean": 1511,
+        "ratingSd": 317,
+        "ratingP1": 758,
+        "ratingP50": 1507,
+        "ratingP99": 2279,
+        "ratingSlope": 1.0118,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.3717
+      },
+      {
+        "round": 50,
+        "sortsBySkill": 0.9845,
+        "strongerWins": 0.6926,
+        "ratingMean": 1511,
+        "ratingSd": 323,
+        "ratingP1": 746,
+        "ratingP50": 1505,
+        "ratingP99": 2309,
+        "ratingSlope": 1.029,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.3774
+      },
+      {
+        "round": 100,
+        "sortsBySkill": 0.9837,
+        "strongerWins": 0.6906,
+        "ratingMean": 1511,
+        "ratingSd": 332,
+        "ratingP1": 742,
+        "ratingP50": 1512,
+        "ratingP99": 2290,
+        "ratingSlope": 1.056,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.3736
+      },
+      {
+        "round": 200,
+        "sortsBySkill": 0.9829,
+        "strongerWins": 0.6874,
+        "ratingMean": 1511,
+        "ratingSd": 345,
+        "ratingP1": 703,
+        "ratingP50": 1506,
+        "ratingP99": 2337,
+        "ratingSlope": 1.0966,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.3841
+      },
+      {
+        "round": 300,
+        "sortsBySkill": 0.9837,
+        "strongerWins": 0.6844,
+        "ratingMean": 1511,
+        "ratingSd": 353,
+        "ratingP1": 675,
+        "ratingP50": 1509,
+        "ratingP99": 2339,
+        "ratingSlope": 1.1223,
+        "topRight": 0.75,
+        "weakestTenthWins": 0.3878
+      },
+      {
+        "round": 500,
+        "sortsBySkill": 0.9853,
+        "strongerWins": 0.6808,
+        "ratingMean": 1511,
+        "ratingSd": 364,
+        "ratingP1": 662,
+        "ratingP50": 1507,
+        "ratingP99": 2407,
+        "ratingSlope": 1.1599,
+        "topRight": 0.9,
+        "weakestTenthWins": 0.3918
+      },
+      {
+        "round": 1000,
+        "sortsBySkill": 0.9863,
+        "strongerWins": 0.6771,
+        "ratingMean": 1511,
+        "ratingSd": 376,
+        "ratingP1": 648,
+        "ratingP50": 1506,
+        "ratingP99": 2402,
+        "ratingSlope": 1.1981,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.3973
+      },
+      {
+        "round": 2000,
+        "sortsBySkill": 0.9859,
+        "strongerWins": 0.6756,
+        "ratingMean": 1511,
+        "ratingSd": 378,
+        "ratingP1": 632,
+        "ratingP50": 1506,
+        "ratingP99": 2422,
+        "ratingSlope": 1.2058,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.3997
+      },
+      {
+        "round": 5000,
+        "sortsBySkill": 0.9867,
+        "strongerWins": 0.6754,
+        "ratingMean": 1511,
+        "ratingSd": 376,
+        "ratingP1": 622,
+        "ratingP50": 1512,
+        "ratingP99": 2417,
+        "ratingSlope": 1.1977,
+        "topRight": 0.9,
+        "weakestTenthWins": 0.3987
+      },
+      {
+        "round": 8000,
+        "sortsBySkill": 0.9867,
+        "strongerWins": 0.6754,
+        "ratingMean": 1511,
+        "ratingSd": 378,
+        "ratingP1": 625,
+        "ratingP50": 1509,
+        "ratingP99": 2414,
+        "ratingSlope": 1.2037,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.399
+      }
+    ],
+    "strongerWins": 0.6761,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 966,
+        "rating": 853,
+        "winRate": 0.3981,
+        "opponentSkillGap": 86
+      },
+      {
+        "decile": 2,
+        "skill": 1186,
+        "rating": 1114,
+        "winRate": 0.4372,
+        "opponentSkillGap": 53
+      },
+      {
+        "decile": 3,
+        "skill": 1307,
+        "rating": 1273,
+        "winRate": 0.4593,
+        "opponentSkillGap": 34
+      },
+      {
+        "decile": 4,
+        "skill": 1392,
+        "rating": 1375,
+        "winRate": 0.4768,
+        "opponentSkillGap": 19
+      },
+      {
+        "decile": 5,
+        "skill": 1467,
+        "rating": 1459,
+        "winRate": 0.4919,
+        "opponentSkillGap": 7
+      },
+      {
+        "decile": 6,
+        "skill": 1548,
+        "rating": 1560,
+        "winRate": 0.5085,
+        "opponentSkillGap": -7
+      },
+      {
+        "decile": 7,
+        "skill": 1628,
+        "rating": 1650,
+        "winRate": 0.5236,
+        "opponentSkillGap": -19
+      },
+      {
+        "decile": 8,
+        "skill": 1720,
+        "rating": 1757,
+        "winRate": 0.5411,
+        "opponentSkillGap": -34
+      },
+      {
+        "decile": 9,
+        "skill": 1832,
+        "rating": 1897,
+        "winRate": 0.5614,
+        "opponentSkillGap": -51
+      },
+      {
+        "decile": 10,
+        "skill": 2058,
+        "rating": 2168,
+        "winRate": 0.6021,
+        "opponentSkillGap": -86
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.4999,
+          "games": 2020603
+        },
+        {
+          "len": 2,
+          "rate": 0.4949,
+          "games": 1009975
+        },
+        {
+          "len": 3,
+          "rate": 0.4899,
+          "games": 499763
+        },
+        {
+          "len": 4,
+          "rate": 0.4849,
+          "games": 244804
+        },
+        {
+          "len": 5,
+          "rate": 0.4796,
+          "games": 118692
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.5001,
+          "games": 2020617
+        },
+        {
+          "len": 2,
+          "rate": 0.5062,
+          "games": 1009916
+        },
+        {
+          "len": 3,
+          "rate": 0.5115,
+          "games": 498684
+        },
+        {
+          "len": 4,
+          "rate": 0.5151,
+          "games": 243571
+        },
+        {
+          "len": 5,
+          "rate": 0.5206,
+          "games": 118102
+        }
+      ],
+      "loseEightInARow": 0.999,
+      "belowStart": {
+        "atLeast90": 0,
+        "from40to60": 0.391
+      },
+      "neverBack": 0,
+      "opponentGap": {
+        "afterThreeLosses": 5.7,
+        "afterThreeWins": -6.1
+      },
+      "coin": {
+        "games": 8000,
+        "loseEightInARow": 1,
+        "belowStart": {
+          "atLeast90": 0.205,
+          "from40to60": 0.1283
+        },
+        "neverBack": 0.0089
+      }
+    },
+    "quitsPer1000Games": 30,
+    "topOnePercentRight": 0.85,
+    "topOnePercent": {
+      "heldBy": 64
+    },
+    "matchGap": {
+      "median": 133,
+      "p90": 324
+    },
+    "leash": {
+      "sd": 58.7,
+      "halfLife": 21.5
+    }
+  },
+  "fair": {
+    "scenario": {
+      "players": 2000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "elo",
+        "k": 32,
+        "start": "skill",
+        "floor": null
+      },
+      "ranks": null,
+      "matchmaker": {
+        "type": "fair",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 8000
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 2
+    },
+    "skills": {
+      "mean": 1510.5177061215588,
+      "sd": 309.89123421057633,
+      "skewness": 0.01696183201241868,
+      "min": 484.8932954626466,
+      "p1": 786.3673911958971,
+      "p10": 1115.0659326505438,
+      "p50": 1510.6205140480272,
+      "p90": 1908.2663267869093,
+      "p99": 2252.7247969734435,
+      "max": 2644.9506875975285,
+      "distinct": 2000
+    },
+    "finalRatings": {
+      "mean": 1510.5177061215575,
+      "sd": 1060.6882608882709,
+      "skewness": 0.006197423353638692,
+      "min": -1676.7183947312985,
+      "p1": -938.3255572424705,
+      "p10": 161.08647669010767,
+      "p50": 1515.0764775875475,
+      "p90": 2901.208432449406,
+      "p99": 4002.0898121226437,
+      "max": 4730.153157081597,
+      "distinct": 2000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "sortsBySkill": 0.9985,
+        "strongerWins": 0.5765,
+        "ratingMean": 1511,
+        "ratingSd": 310,
+        "ratingP1": 794,
+        "ratingP50": 1506,
+        "ratingP99": 2262,
+        "ratingSlope": 0.9999,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.495
+      },
+      {
+        "round": 5,
+        "sortsBySkill": 0.9937,
+        "strongerWins": 0.5851,
+        "ratingMean": 1511,
+        "ratingSd": 312,
+        "ratingP1": 777,
+        "ratingP50": 1508,
+        "ratingP99": 2249,
+        "ratingSlope": 1.0005,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.4838
+      },
+      {
+        "round": 10,
+        "sortsBySkill": 0.9901,
+        "strongerWins": 0.5945,
+        "ratingMean": 1511,
+        "ratingSd": 314,
+        "ratingP1": 779,
+        "ratingP50": 1510,
+        "ratingP99": 2244,
+        "ratingSlope": 1.0037,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.461
+      },
+      {
+        "round": 25,
+        "sortsBySkill": 0.9862,
+        "strongerWins": 0.6038,
+        "ratingMean": 1511,
+        "ratingSd": 319,
+        "ratingP1": 765,
+        "ratingP50": 1508,
+        "ratingP99": 2265,
+        "ratingSlope": 1.0176,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.466
+      },
+      {
+        "round": 50,
+        "sortsBySkill": 0.9836,
+        "strongerWins": 0.606,
+        "ratingMean": 1511,
+        "ratingSd": 328,
+        "ratingP1": 744,
+        "ratingP50": 1508,
+        "ratingP99": 2286,
+        "ratingSlope": 1.043,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.4674
+      },
+      {
+        "round": 100,
+        "sortsBySkill": 0.9843,
+        "strongerWins": 0.6071,
+        "ratingMean": 1511,
+        "ratingSd": 345,
+        "ratingP1": 716,
+        "ratingP50": 1512,
+        "ratingP99": 2314,
+        "ratingSlope": 1.0973,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.4636
+      },
+      {
+        "round": 200,
+        "sortsBySkill": 0.9861,
+        "strongerWins": 0.6018,
+        "ratingMean": 1511,
+        "ratingSd": 374,
+        "ratingP1": 634,
+        "ratingP50": 1509,
+        "ratingP99": 2399,
+        "ratingSlope": 1.1925,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.4683
+      },
+      {
+        "round": 300,
+        "sortsBySkill": 0.987,
+        "strongerWins": 0.5976,
+        "ratingMean": 1511,
+        "ratingSd": 400,
+        "ratingP1": 578,
+        "ratingP50": 1510,
+        "ratingP99": 2448,
+        "ratingSlope": 1.2767,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.4684
+      },
+      {
+        "round": 500,
+        "sortsBySkill": 0.9878,
+        "strongerWins": 0.5915,
+        "ratingMean": 1511,
+        "ratingSd": 444,
+        "ratingP1": 467,
+        "ratingP50": 1502,
+        "ratingP99": 2531,
+        "ratingSlope": 1.4182,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.4742
+      },
+      {
+        "round": 1000,
+        "sortsBySkill": 0.9911,
+        "strongerWins": 0.5838,
+        "ratingMean": 1511,
+        "ratingSd": 532,
+        "ratingP1": 258,
+        "ratingP50": 1512,
+        "ratingP99": 2748,
+        "ratingSlope": 1.7029,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.4781
+      },
+      {
+        "round": 2000,
+        "sortsBySkill": 0.9923,
+        "strongerWins": 0.5738,
+        "ratingMean": 1511,
+        "ratingSd": 657,
+        "ratingP1": -25,
+        "ratingP50": 1498,
+        "ratingP99": 3042,
+        "ratingSlope": 2.1044,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.4832
+      },
+      {
+        "round": 5000,
+        "sortsBySkill": 0.9943,
+        "strongerWins": 0.5623,
+        "ratingMean": 1511,
+        "ratingSd": 898,
+        "ratingP1": -598,
+        "ratingP50": 1509,
+        "ratingP99": 3642,
+        "ratingSlope": 2.8822,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.4879
+      },
+      {
+        "round": 8000,
+        "sortsBySkill": 0.9946,
+        "strongerWins": 0.5546,
+        "ratingMean": 1511,
+        "ratingSd": 1061,
+        "ratingP1": -938,
+        "ratingP50": 1515,
+        "ratingP99": 4002,
+        "ratingSlope": 3.4063,
+        "topRight": 0.9,
+        "weakestTenthWins": 0.4909
+      }
+    ],
+    "strongerWins": 0.5644,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 966,
+        "rating": -344,
+        "winRate": 0.4867,
+        "opponentSkillGap": 9
+      },
+      {
+        "decile": 2,
+        "skill": 1186,
+        "rating": 400,
+        "winRate": 0.4923,
+        "opponentSkillGap": 6
+      },
+      {
+        "decile": 3,
+        "skill": 1307,
+        "rating": 797,
+        "winRate": 0.4944,
+        "opponentSkillGap": 4
+      },
+      {
+        "decile": 4,
+        "skill": 1392,
+        "rating": 1112,
+        "winRate": 0.4971,
+        "opponentSkillGap": 2
+      },
+      {
+        "decile": 5,
+        "skill": 1467,
+        "rating": 1363,
+        "winRate": 0.4994,
+        "opponentSkillGap": 0
+      },
+      {
+        "decile": 6,
+        "skill": 1548,
+        "rating": 1648,
+        "winRate": 0.5008,
+        "opponentSkillGap": -1
+      },
+      {
+        "decile": 7,
+        "skill": 1628,
+        "rating": 1917,
+        "winRate": 0.503,
+        "opponentSkillGap": -2
+      },
+      {
+        "decile": 8,
+        "skill": 1720,
+        "rating": 2228,
+        "winRate": 0.5049,
+        "opponentSkillGap": -3
+      },
+      {
+        "decile": 9,
+        "skill": 1832,
+        "rating": 2617,
+        "winRate": 0.5083,
+        "opponentSkillGap": -6
+      },
+      {
+        "decile": 10,
+        "skill": 2058,
+        "rating": 3367,
+        "winRate": 0.5131,
+        "opponentSkillGap": -9
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.4998,
+          "games": 2016761
+        },
+        {
+          "len": 2,
+          "rate": 0.4958,
+          "games": 1007886
+        },
+        {
+          "len": 3,
+          "rate": 0.4919,
+          "games": 499682
+        },
+        {
+          "len": 4,
+          "rate": 0.4868,
+          "games": 245778
+        },
+        {
+          "len": 5,
+          "rate": 0.4833,
+          "games": 119639
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4996,
+          "games": 2016765
+        },
+        {
+          "len": 2,
+          "rate": 0.5049,
+          "games": 1009028
+        },
+        {
+          "len": 3,
+          "rate": 0.5093,
+          "games": 499549
+        },
+        {
+          "len": 4,
+          "rate": 0.5123,
+          "games": 245087
+        },
+        {
+          "len": 5,
+          "rate": 0.518,
+          "games": 119523
+        }
+      ],
+      "loseEightInARow": 1,
+      "belowStart": {
+        "atLeast90": 0.287,
+        "from40to60": 0.06
+      },
+      "neverBack": 0,
+      "opponentGap": {
+        "afterThreeLosses": 0.1,
+        "afterThreeWins": -0.1
+      },
+      "coin": {
+        "games": 8000,
+        "loseEightInARow": 1,
+        "belowStart": {
+          "atLeast90": 0.205,
+          "from40to60": 0.1283
+        },
+        "neverBack": 0.0089
+      }
+    },
+    "quitsPer1000Games": 29.8,
+    "topOnePercentRight": 0.9,
+    "topOnePercent": {
+      "heldBy": 50
+    },
+    "matchGap": {
+      "median": 47,
+      "p90": 116
+    },
+    "leash": {
+      "sd": 86.3,
+      "halfLife": 39.9
+    }
+  },
+  "random": {
+    "scenario": {
+      "players": 2000,
+      "skill": {
+        "shape": "normal",
+        "mean": 1500,
+        "sd": 300
+      },
+      "joins": [],
+      "activity": null,
+      "improvement": {
+        "learning": null,
+        "basePerGame": 0,
+        "frozen": 0
+      },
+      "game": {
+        "curve": "logistic"
+      },
+      "rating": {
+        "system": "elo",
+        "k": 32,
+        "start": "skill",
+        "floor": null
+      },
+      "ranks": null,
+      "matchmaker": {
+        "type": "random",
+        "window": 50,
+        "group": 8
+      },
+      "season": {
+        "warmup": 0,
+        "rounds": 8000
+      },
+      "churn": {
+        "base": 0.02,
+        "perLoss": 0.01,
+        "leave": false
+      },
+      "seed": 2
+    },
+    "skills": {
+      "mean": 1510.5177061215588,
+      "sd": 309.89123421057633,
+      "skewness": 0.01696183201241868,
+      "min": 484.8932954626466,
+      "p1": 786.3673911958971,
+      "p10": 1115.0659326505438,
+      "p50": 1510.6205140480272,
+      "p90": 1908.2663267869093,
+      "p99": 2252.7247969734435,
+      "max": 2644.9506875975285,
+      "distinct": 2000
+    },
+    "finalRatings": {
+      "mean": 1510.517706121553,
+      "sd": 324.89709173081695,
+      "skewness": 0.02596391938303925,
+      "min": 429.23659129880025,
+      "p1": 763.8727275722066,
+      "p10": 1091.968327225269,
+      "p50": 1506.9641723468765,
+      "p90": 1929.73046532112,
+      "p99": 2279.640972005952,
+      "max": 2683.33211798371,
+      "distinct": 2000
+    },
+    "overTime": [
+      {
+        "round": 1,
+        "sortsBySkill": 0.9991,
+        "strongerWins": 0.8131,
+        "ratingMean": 1511,
+        "ratingSd": 310,
+        "ratingP1": 786,
+        "ratingP50": 1509,
+        "ratingP99": 2253,
+        "ratingSlope": 1.0005,
+        "topRight": 1,
+        "weakestTenthWins": 0.135
+      },
+      {
+        "round": 5,
+        "sortsBySkill": 0.9957,
+        "strongerWins": 0.8112,
+        "ratingMean": 1511,
+        "ratingSd": 311,
+        "ratingP1": 802,
+        "ratingP50": 1509,
+        "ratingP99": 2259,
+        "ratingSlope": 0.9998,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.1275
+      },
+      {
+        "round": 10,
+        "sortsBySkill": 0.9932,
+        "strongerWins": 0.813,
+        "ratingMean": 1511,
+        "ratingSd": 312,
+        "ratingP1": 797,
+        "ratingP50": 1509,
+        "ratingP99": 2268,
+        "ratingSlope": 1.0013,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.108
+      },
+      {
+        "round": 25,
+        "sortsBySkill": 0.9877,
+        "strongerWins": 0.8117,
+        "ratingMean": 1511,
+        "ratingSd": 314,
+        "ratingP1": 784,
+        "ratingP50": 1513,
+        "ratingP99": 2273,
+        "ratingSlope": 1.0037,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.1023
+      },
+      {
+        "round": 50,
+        "sortsBySkill": 0.9847,
+        "strongerWins": 0.8115,
+        "ratingMean": 1511,
+        "ratingSd": 317,
+        "ratingP1": 778,
+        "ratingP50": 1507,
+        "ratingP99": 2276,
+        "ratingSlope": 1.0095,
+        "topRight": 0.9,
+        "weakestTenthWins": 0.1166
+      },
+      {
+        "round": 100,
+        "sortsBySkill": 0.9853,
+        "strongerWins": 0.8133,
+        "ratingMean": 1511,
+        "ratingSd": 319,
+        "ratingP1": 758,
+        "ratingP50": 1509,
+        "ratingP99": 2272,
+        "ratingSlope": 1.017,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.1094
+      },
+      {
+        "round": 200,
+        "sortsBySkill": 0.9847,
+        "strongerWins": 0.8117,
+        "ratingMean": 1511,
+        "ratingSd": 320,
+        "ratingP1": 765,
+        "ratingP50": 1510,
+        "ratingP99": 2255,
+        "ratingSlope": 1.0176,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.1169
+      },
+      {
+        "round": 300,
+        "sortsBySkill": 0.9838,
+        "strongerWins": 0.8123,
+        "ratingMean": 1511,
+        "ratingSd": 322,
+        "ratingP1": 758,
+        "ratingP50": 1506,
+        "ratingP99": 2262,
+        "ratingSlope": 1.0232,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.111
+      },
+      {
+        "round": 500,
+        "sortsBySkill": 0.9841,
+        "strongerWins": 0.8119,
+        "ratingMean": 1511,
+        "ratingSd": 324,
+        "ratingP1": 763,
+        "ratingP50": 1504,
+        "ratingP99": 2282,
+        "ratingSlope": 1.0317,
+        "topRight": 0.8,
+        "weakestTenthWins": 0.1146
+      },
+      {
+        "round": 1000,
+        "sortsBySkill": 0.985,
+        "strongerWins": 0.812,
+        "ratingMean": 1511,
+        "ratingSd": 325,
+        "ratingP1": 743,
+        "ratingP50": 1507,
+        "ratingP99": 2294,
+        "ratingSlope": 1.0341,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.112
+      },
+      {
+        "round": 2000,
+        "sortsBySkill": 0.9841,
+        "strongerWins": 0.812,
+        "ratingMean": 1511,
+        "ratingSd": 324,
+        "ratingP1": 766,
+        "ratingP50": 1508,
+        "ratingP99": 2255,
+        "ratingSlope": 1.03,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.1144
+      },
+      {
+        "round": 5000,
+        "sortsBySkill": 0.9835,
+        "strongerWins": 0.8119,
+        "ratingMean": 1511,
+        "ratingSd": 326,
+        "ratingP1": 776,
+        "ratingP50": 1498,
+        "ratingP99": 2271,
+        "ratingSlope": 1.0362,
+        "topRight": 0.85,
+        "weakestTenthWins": 0.1132
+      },
+      {
+        "round": 8000,
+        "sortsBySkill": 0.9837,
+        "strongerWins": 0.812,
+        "ratingMean": 1511,
+        "ratingSd": 325,
+        "ratingP1": 764,
+        "ratingP50": 1507,
+        "ratingP99": 2280,
+        "ratingSlope": 1.0336,
+        "topRight": 0.95,
+        "weakestTenthWins": 0.1139
+      }
+    ],
+    "strongerWins": 0.8119,
+    "bySkillDecile": [
+      {
+        "decile": 1,
+        "skill": 966,
+        "rating": 949,
+        "winRate": 0.1136,
+        "opponentSkillGap": 544
+      },
+      {
+        "decile": 2,
+        "skill": 1186,
+        "rating": 1174,
+        "winRate": 0.226,
+        "opponentSkillGap": 325
+      },
+      {
+        "decile": 3,
+        "skill": 1307,
+        "rating": 1295,
+        "winRate": 0.318,
+        "opponentSkillGap": 204
+      },
+      {
+        "decile": 4,
+        "skill": 1392,
+        "rating": 1395,
+        "winRate": 0.3922,
+        "opponentSkillGap": 118
+      },
+      {
+        "decile": 5,
+        "skill": 1467,
+        "rating": 1463,
+        "winRate": 0.4596,
+        "opponentSkillGap": 44
+      },
+      {
+        "decile": 6,
+        "skill": 1548,
+        "rating": 1555,
+        "winRate": 0.5355,
+        "opponentSkillGap": -38
+      },
+      {
+        "decile": 7,
+        "skill": 1628,
+        "rating": 1626,
+        "winRate": 0.6087,
+        "opponentSkillGap": -118
+      },
+      {
+        "decile": 8,
+        "skill": 1720,
+        "rating": 1726,
+        "winRate": 0.6869,
+        "opponentSkillGap": -209
+      },
+      {
+        "decile": 9,
+        "skill": 1832,
+        "rating": 1844,
+        "winRate": 0.7723,
+        "opponentSkillGap": -322
+      },
+      {
+        "decile": 10,
+        "skill": 2058,
+        "rating": 2078,
+        "winRate": 0.8872,
+        "opponentSkillGap": -548
+      }
+    ],
+    "streaks": {
+      "who": "players between the 25th and 75th percentile of skill",
+      "afterWins": [
+        {
+          "len": 1,
+          "rate": 0.499,
+          "games": 1911566
+        },
+        {
+          "len": 2,
+          "rate": 0.5208,
+          "games": 953828
+        },
+        {
+          "len": 3,
+          "rate": 0.5413,
+          "games": 496667
+        },
+        {
+          "len": 4,
+          "rate": 0.5594,
+          "games": 268801
+        },
+        {
+          "len": 5,
+          "rate": 0.5684,
+          "games": 150367
+        }
+      ],
+      "afterLosses": [
+        {
+          "len": 1,
+          "rate": 0.4993,
+          "games": 1911573
+        },
+        {
+          "len": 2,
+          "rate": 0.4781,
+          "games": 956942
+        },
+        {
+          "len": 3,
+          "rate": 0.4591,
+          "games": 499357
+        },
+        {
+          "len": 4,
+          "rate": 0.4413,
+          "games": 270087
+        },
+        {
+          "len": 5,
+          "rate": 0.4265,
+          "games": 150892
+        }
+      ],
+      "loseEightInARow": 0.945,
+      "belowStart": {
+        "atLeast90": 0,
+        "from40to60": 0.965
+      },
+      "neverBack": 0,
+      "opponentGap": {
+        "afterThreeLosses": 95.5,
+        "afterThreeWins": -94.6
+      },
+      "coin": {
+        "games": 8000,
+        "loseEightInARow": 1,
+        "belowStart": {
+          "atLeast90": 0.205,
+          "from40to60": 0.1283
+        },
+        "neverBack": 0.0089
+      }
+    },
+    "quitsPer1000Games": 41.1,
+    "topOnePercentRight": 0.95,
+    "topOnePercent": {
+      "heldBy": 55
+    },
+    "matchGap": {
+      "median": 309,
+      "p90": 755
+    },
+    "leash": {
+      "sd": 54.3,
+      "halfLife": 29.3
+    }
+  }
+}

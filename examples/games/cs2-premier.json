@@ -1,0 +1,29 @@
+{
+  "about": {
+    "name": "Counter-Strike 2: Premier, Season 5 (2026)",
+    "sourced": [
+      "The rank is the CS Rating itself, shown as a number in colour bands of 5,000.",
+      "Bands placed so a pool rated at its skill splits like Leetify's September 2026 users: 20.3 / 23.3 / 26.5 / 19.7 / 8.5 / 1.8 / 0.1% from under 5,000 to 30,000 and up (a tracker sample that leans toward engaged players)."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "The rating floor and the seasonal recalibration (10 wins to show a rating) are left out.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://www.pcgamer.com/counter-strike-2-ranks-premier/",
+      "https://www.esportstales.com/csgo/rank-distribution-and-percentage-of-players"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "tiers": ["under 5,000", "5,000s", "10,000s", "15,000s", "20,000s", "25,000s", "30,000+"],
+    "divisions": 1,
+    "pointsPerDivision": 5000,
+    "shares": [20.3, 23.3, 26.5, 19.7, 8.5, 1.8, 0.1],
+    "shown": "rating"
+  }
+}

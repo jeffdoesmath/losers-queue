@@ -1,0 +1,5 @@
+{
+  "players": 2000,
+  "season": { "rounds": 8000 },
+  "seed": 2
+}

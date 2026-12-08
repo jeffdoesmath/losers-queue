@@ -1,0 +1,8 @@
+{
+  "players": 10000,
+  "rating": { "system": "points", "start": 0 },
+  "ranks": {},
+  "activity": { "min": 0.01, "max": 1 },
+  "season": { "rounds": 1000 },
+  "seed": 2
+}

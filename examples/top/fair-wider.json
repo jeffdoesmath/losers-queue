@@ -1,0 +1,6 @@
+{
+  "players": 2000,
+  "matchmaker": { "window": 150 },
+  "season": { "rounds": 8000 },
+  "seed": 2
+}

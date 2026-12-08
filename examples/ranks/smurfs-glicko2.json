@@ -1,0 +1,1 @@
+{ "players": 10000, "rating": { "system": "glicko2" }, "ranks": {}, "joins": [{ "label": "smurfs", "perRound": 2, "skill": { "mean": 2100, "sd": 150 } }] }

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>losers-queue: play a ranked season</title>
+<meta name="description" content="Describe a player population and a ranked system, play a season in your browser, and share it as a link.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>losers-queue</h1>
+  <p>Describe a player population and a ranked system, play a season, and see what the players would go
+  through. Every setting goes into the link, so you can send someone the exact season you played.</p>
+</header>
+
+<main class="layout">
+  <details class="settings-wrap" id="settings-wrap" open>
+    <summary id="settings-summary">Settings</summary>
+    <form id="settings" class="settings" autocomplete="off" novalidate>
+
+      <div class="start-from">
+        <label for="preset">Start from</label>
+        <select id="preset">
+          <option value="">The defaults</option>
+          <option value="custom" hidden disabled>Your own settings</option>
+          <optgroup label="Real games' ladders">
+            <option value="games/league-of-legends">League of Legends</option>
+            <option value="games/league-ranked-rush">League of Legends, Ranked Rush</option>
+            <option value="games/valorant">Valorant</option>
+            <option value="games/rainbow-six-siege-ranked-2">Rainbow Six Siege, Ranked 2.0</option>
+            <option value="games/overwatch-2">Overwatch 2</option>
+            <option value="games/rocket-league-doubles">Rocket League, 2v2</option>
+            <option value="games/cs2-premier">Counter-Strike 2, Premier</option>
+            <option value="games/for-honor">For Honor, Duel</option>
+          </optgroup>
+          <optgroup label="Same spread, different shape">
+            <option value="shapes/uniform">Uniform skill</option>
+            <option value="shapes/poisson">Poisson skill (15 levels)</option>
+            <option value="shapes/lognormal">Lognormal skill (long top tail)</option>
+            <option value="shapes/two-groups">Two groups</option>
+          </optgroup>
+          <optgroup label="Rating systems from a fresh start">
+            <option value="systems/fresh-elo-k32">Elo, K 32</option>
+            <option value="systems/fresh-glicko2">Glicko-2</option>
+            <option value="systems/fresh-openskill">OpenSkill</option>
+          </optgroup>
+          <optgroup label="Players joining">
+            <option value="population/smurfs-elo-k32">Smurfs under Elo</option>
+            <option value="population/smurfs-glicko2">Smurfs under Glicko-2</option>
+            <option value="population/newcomers-elo-k32">Weaker newcomers, Elo</option>
+            <option value="population/newcomers-elo-k32-placed-low">Weaker newcomers placed low</option>
+            <option value="population/newcomers-quitting">Newcomers who quit</option>
+          </optgroup>
+          <optgroup label="Visible ranks">
+            <option value="ranks/league-season-elo-k32">League ranks over a season</option>
+            <option value="ranks/smurfs-glicko2">Smurfs climbing League ranks</option>
+          </optgroup>
+          <optgroup label="Everyone starts at the bottom">
+            <option value="resets/visible-reset">Shown at Iron IV, rating kept</option>
+            <option value="resets/visible-reset-boosted">The same, bigger LP gains</option>
+            <option value="resets/elo-at-floor">Elo, everyone at the floor</option>
+            <option value="resets/elo-at-middle">Elo, everyone at 1,500</option>
+            <option value="resets/for-honor">For Honor's points ladder</option>
+          </optgroup>
+          <optgroup label="Streaks and matchmakers">
+            <option value="streaks/fair-elo-k32">Fair matchmaker, Elo K 32</option>
+            <option value="streaks/fair-elo-k16">Fair matchmaker, Elo K 16</option>
+            <option value="eomm/eomm">EOMM</option>
+            <option value="eomm/fair-wider">Fair, wider groups</option>
+            <option value="eomm/eomm-wider">EOMM, wider groups</option>
+          </optgroup>
+          <optgroup label="The top and players improving">
+            <option value="top/act">Who holds the top 1% over an act</option>
+            <option value="learning/curves">Everyone on a learning curve</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Players</legend>
+        <label>How many at the start <input type="number" data-path="players" data-type="number" min="2" step="2"></label>
+        <label>How skill is spread
+          <select data-path="skill.shape" data-type="text">
+            <option value="normal">Normal (bell curve)</option>
+            <option value="uniform">Uniform (no tails)</option>
+            <option value="poisson">Poisson (a few levels, skewed up)</option>
+            <option value="lognormal">Lognormal (long top tail)</option>
+            <option value="twoGroups">Two groups</option>
+          </select>
+        </label>
+        <div class="pair" data-show="skill.shape!=list">
+          <label>Average skill <input type="number" data-path="skill.mean" data-type="number" step="50"></label>
+          <label>Spread (sd) <input type="number" data-path="skill.sd" data-type="number" min="0" step="25"></label>
+        </div>
+        <label data-show="skill.shape=poisson">λ, the Poisson mean <input type="number" data-path="skill.lambda" data-type="number" min="0.1" step="1"></label>
+        <label data-show="skill.shape=lognormal">σ, how skewed <input type="number" data-path="skill.sigma" data-type="number" min="0.05" step="0.1"></label>
+        <div class="pair" data-show="skill.shape=twoGroups">
+          <label>Second group's share <span class="unit"><input type="number" data-path="skill.share" data-type="percent" min="1" max="99" step="1">%</span></label>
+          <label>How far above, in sd <input type="number" data-path="skill.gap" data-type="number" step="0.5"></label>
+        </div>
+        <p class="hint">Skill is in rating points: a player 400 points better wins about 91% of the time.
+          Every shape has the same average and spread, so only the shape differs.</p>
+        <label>Who wins a game
+          <select data-path="game.curve" data-type="text">
+            <option value="logistic">Logistic, as Elo assumes</option>
+            <option value="normal">Normal, Elo's original model</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Rating system</legend>
+        <label>System
+          <select data-path="rating.system" data-type="text">
+            <option value="elo">Elo</option>
+            <option value="glicko2">Glicko-2</option>
+            <option value="openskill">OpenSkill</option>
+            <option value="points">A points ladder (For Honor)</option>
+          </select>
+        </label>
+        <label data-show="rating.system=elo">K, the points a game can move
+          <select data-path="rating.k" data-type="k">
+            <option value="16">16</option>
+            <option value="24">24</option>
+            <option value="32">32</option>
+            <option value="40">40</option>
+            <option value="fide">FIDE's: 40, then 20, then 10</option>
+          </select>
+        </label>
+        <label data-show="rating.system!=points">Ratings start
+          <select data-path="rating.start" data-type="start">
+            <option value="skill">At true skill: a season in progress</option>
+            <option value="1500">Everyone at 1,500: a new game</option>
+          </select>
+        </label>
+        <label data-show="rating.system=elo">Lowest rating allowed <input type="number" data-path="rating.floor" data-type="numberOrNull" step="50" placeholder="none"></label>
+        <p class="hint" data-show="rating.system=glicko2">Glicko-2 tracks how sure it is of each rating (RD): new
+          players move fast, settled ones slowly, and RD grows again for rounds a player sits out.</p>
+        <p class="hint" data-show="rating.system=openskill">OpenSkill (Weng-Lin) also tracks uncertainty; settled, it
+          moves about as much as Elo with K 10.</p>
+        <p class="hint" data-show="rating.system=points">Fixed points: +20 a win, and a loss costs 5 in Bronze up to 25 in
+          Diamond. Players are matched on their points.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ranks players see</legend>
+        <label>Ranks
+          <select id="ranks-mode">
+            <option value="none">None, only the rating</option>
+            <option value="lp" data-show="rating.system!=points">Rank points, shown where the rating is</option>
+            <option value="reset" data-show="rating.system!=points">Rank points, everyone shown at the bottom first</option>
+            <option value="bands" data-show="rating.system!=points">Bands of the rating, no rank points</option>
+            <option value="names" data-show="rating.system=points">For Honor's names for the points</option>
+          </select>
+        </label>
+        <div class="pair" data-show="ranks.layer">
+          <label>Points for a win <input type="number" data-path="ranks.perGame" data-type="number" min="1" step="5"></label>
+          <label>For a loss <input type="number" data-path="ranks.perLoss" data-type="numberOrNull" min="1" step="5" placeholder="the same"></label>
+        </div>
+        <div class="pair" data-show="ranks.layer">
+          <label>Most a game moves <input type="number" data-path="ranks.max" data-type="number" min="1" step="5"></label>
+          <label>Pull toward the rating <span class="unit"><input type="number" data-path="ranks.pull" data-type="percent" min="0" step="1">%</span></label>
+        </div>
+        <p class="hint" id="ranks-hint" data-show="ranks.layer"></p>
+        <p class="hint" data-show="ranks.shown=rating">The rank is the band the rating falls in, as Rocket League and CS2
+          show it, so it moves exactly with the rating.</p>
+        <p class="hint" data-show="ranks.shares">The tiers sit where a published share of players in each tier puts
+          them (<code>ranks.shares</code> in the JSON).</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Matchmaking</legend>
+        <label>Matchmaker
+          <select data-path="matchmaker.type" data-type="text">
+            <option value="fair">Fair: pair players close in rating</option>
+            <option value="random">Random: ignore ratings</option>
+            <option value="eomm">EOMM: pair to keep players from quitting</option>
+          </select>
+        </label>
+        <label data-show="matchmaker.type!=random">How far apart pairs can be, in rating points <input type="number" data-path="matchmaker.window" data-type="number" min="0" step="10"></label>
+        <label data-show="matchmaker.type=eomm">Group size EOMM pairs within <input type="number" data-path="matchmaker.group" data-type="number" min="2" step="2"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Season</legend>
+        <div class="pair">
+          <label>Rounds <input type="number" data-path="season.rounds" data-type="number" min="1" step="50"></label>
+          <label>Warm-up rounds first <input type="number" data-path="season.warmup" data-type="number" min="0" step="50"></label>
+        </div>
+        <p class="hint">Each round everyone in the pool plays one game.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Players joining</legend>
+        <div id="joins"></div>
+        <button type="button" id="add-join" class="quiet">Add a group of joining players</button>
+        <p class="hint">Each joiner starts as a new player, at a new player's rating, whatever their skill.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Quitting and part-time play</legend>
+        <div class="pair">
+          <label>Chance of quitting after a game <span class="unit"><input type="number" data-path="churn.base" data-type="percent" min="0" step="0.1">%</span></label>
+          <label>Plus, per loss in a row <span class="unit"><input type="number" data-path="churn.perLoss" data-type="percent" min="0" step="0.1">%</span></label>
+        </div>
+        <label class="check"><input type="checkbox" data-path="churn.leave" data-type="bool"> Players who quit leave for good</label>
+        <label class="check"><input type="checkbox" id="everyone-plays"> Everyone plays every round</label>
+        <label data-show="activity">The least anyone plays <span class="unit"><input type="number" id="activity-min" min="1" max="100" step="1">% of rounds</span></label>
+        <p class="hint">Quitting is a guess (losing streaks make people quit), not measured. Without “leave for
+          good”, quits are only counted.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Players getting better</legend>
+        <label>The whole base improves per round, in rating points <input type="number" data-path="improvement.basePerGame" data-type="number" step="0.25"></label>
+        <label>Share who stop improving <span class="unit"><input type="number" data-path="improvement.frozen" data-type="percent" min="0" max="100" step="1">%</span></label>
+        <label>Random seed <input type="number" data-path="seed" data-type="number" step="1"></label>
+      </fieldset>
+
+      <details class="json">
+        <summary>The scenario as JSON</summary>
+        <textarea id="json" spellcheck="false" rows="10" aria-label="Scenario JSON"></textarea>
+        <p class="hint">Only settings that differ from the defaults. Anything the form doesn't show, such as each
+          player's own learning curve, can go here (see the README).</p>
+      </details>
+    </form>
+  </details>
+
+  <section class="results" id="results" aria-live="polite">
+    <details class="about" id="about" hidden>
+      <summary><h2 id="about-name"></h2></summary>
+      <div class="about-cols">
+        <div class="sourced">
+          <h3>From the sources</h3>
+          <ul id="about-sourced"></ul>
+        </div>
+        <div class="assumed">
+          <h3>Assumed here</h3>
+          <ul id="about-assumed"></ul>
+        </div>
+      </div>
+      <p class="about-sources" id="about-sources"></p>
+    </details>
+    <div class="toolbar">
+      <p id="status" class="status">Loading…</p>
+      <div class="actions">
+        <button type="button" id="copy-link">Copy link</button>
+        <button type="button" id="download" class="quiet">Download the report</button>
+      </div>
+    </div>
+    <p id="error" class="error" hidden></p>
+    <div id="report"></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "about": {
+    "name": "League of Legends: Solo/Duo, a season under way",
+    "sourced": [
+      "Iron to Diamond in 4 divisions of 100 LP, then Master with no top. LP stops at 0.",
+      "A hidden MMR picks opponents, and LP gains and losses lean toward it.",
+      "Tiers placed so a pool rated at its skill splits like LeagueOfGraphs' December 2026 sample: 3.9 / 16 / 20 / 23 / 18 / 14 / 4.1% from Iron to Diamond, Master and up 0.9% (a tracker sample, data/distributions.json)."
+    ],
+    "assumed": [
+      "The rating behind the rank: Glicko-2 here, as the game doesn't publish its formula.",
+      "LP per game: 20 when rank and MMR agree, 5 to 35 otherwise.",
+      "Grandmaster and Challenger seat limits, decay and demotion buffers are left out.",
+      "Games are played 1 vs 1 here; the real queue is teams."
+    ],
+    "sources": [
+      "https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp",
+      "https://support.riotgames.com/en-us/league-of-legends/gameplay/placements-promotions-series-demotions-and-decay",
+      "https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier"
+    ]
+  },
+  "players": 10000,
+  "rating": {
+    "system": "glicko2"
+  },
+  "ranks": {
+    "shares": [3.9, 16, 20, 23, 18, 14, 4.1, 0.905]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "eomm against fair": [
+    {
+      "games": 50,
+      "resultsOnly": 0.094,
+      "opponentsRatings": 0.899
+    },
+    {
+      "games": 100,
+      "resultsOnly": 0.104,
+      "opponentsRatings": 0.996
+    },
+    {
+      "games": 300,
+      "resultsOnly": 0.158,
+      "opponentsRatings": 1
+    },
+    {
+      "games": 1000,
+      "resultsOnly": 0.293,
+      "opponentsRatings": 1
+    }
+  ],
+  "eomm-wider against fair-wider": [
+    {
+      "games": 50,
+      "resultsOnly": 0.271,
+      "opponentsRatings": 0.946
+    },
+    {
+      "games": 100,
+      "resultsOnly": 0.419,
+      "opponentsRatings": 0.999
+    },
+    {
+      "games": 300,
+      "resultsOnly": 0.833,
+      "opponentsRatings": 1
+    },
+    {
+      "games": 1000,
+      "resultsOnly": 1,
+      "opponentsRatings": 1
+    }
+  ]
+}
